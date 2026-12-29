@@ -1,0 +1,130 @@
+x	y	label	showSelected1
+45	5	No co-occurring topics	*special | 3500
+45	5	No focal problems at this rating	2-sat | 900
+45	5	No focal problems at this rating	2-sat | 1000
+45	5	No focal problems at this rating	2-sat | 1100
+45	5	No focal problems at this rating	2-sat | 1200
+45	5	No focal problems at this rating	2-sat | 1300
+45	5	No focal problems at this rating	2-sat | 1800
+45	5	No focal problems at this rating	2-sat | 2900
+45	5	No focal problems at this rating	2-sat | 3000
+45	5	No focal problems at this rating	2-sat | 3300
+45	5	No focal problems at this rating	chinese remainder theorem | 900
+45	5	No focal problems at this rating	chinese remainder theorem | 1100
+45	5	No focal problems at this rating	chinese remainder theorem | 1200
+45	5	No focal problems at this rating	chinese remainder theorem | 1400
+45	5	No focal problems at this rating	chinese remainder theorem | 1500
+45	5	No focal problems at this rating	chinese remainder theorem | 1600
+45	5	No focal problems at this rating	chinese remainder theorem | 2500
+45	5	No focal problems at this rating	chinese remainder theorem | 3000
+45	5	No focal problems at this rating	chinese remainder theorem | 3300
+45	5	No focal problems at this rating	chinese remainder theorem | 3400
+45	5	No focal problems at this rating	communication | 800
+45	5	No focal problems at this rating	communication | 900
+45	5	No focal problems at this rating	communication | 1000
+45	5	No focal problems at this rating	communication | 1100
+45	5	No focal problems at this rating	communication | 1200
+45	5	No focal problems at this rating	communication | 1300
+45	5	No focal problems at this rating	communication | 1400
+45	5	No focal problems at this rating	communication | 1500
+45	5	No focal problems at this rating	communication | 1600
+45	5	No focal problems at this rating	communication | 1700
+45	5	No focal problems at this rating	communication | 1800
+45	5	No focal problems at this rating	communication | 1900
+45	5	No focal problems at this rating	communication | 2300
+45	5	No focal problems at this rating	communication | 2400
+45	5	No focal problems at this rating	communication | 2500
+45	5	No focal problems at this rating	communication | 2600
+45	5	No focal problems at this rating	communication | 2800
+45	5	No focal problems at this rating	communication | 3000
+45	5	No focal problems at this rating	communication | 3100
+45	5	No focal problems at this rating	communication | 3200
+45	5	No focal problems at this rating	communication | 3300
+45	5	No focal problems at this rating	communication | 3400
+45	5	No focal problems at this rating	divide and conquer | 800
+45	5	No focal problems at this rating	divide and conquer | 900
+45	5	No focal problems at this rating	divide and conquer | 1000
+45	5	No focal problems at this rating	divide and conquer | 1100
+45	5	No focal problems at this rating	dsu | 900
+45	5	No focal problems at this rating	expression parsing | 900
+45	5	No focal problems at this rating	expression parsing | 1000
+45	5	No focal problems at this rating	expression parsing | 1200
+45	5	No focal problems at this rating	expression parsing | 2400
+45	5	No focal problems at this rating	expression parsing | 2700
+45	5	No focal problems at this rating	expression parsing | 2800
+45	5	No focal problems at this rating	expression parsing | 2900
+45	5	No focal problems at this rating	expression parsing | 3100
+45	5	No focal problems at this rating	expression parsing | 3200
+45	5	No focal problems at this rating	expression parsing | 3300
+45	5	No focal problems at this rating	expression parsing | 3500
+45	5	No focal problems at this rating	fft | 800
+45	5	No focal problems at this rating	fft | 900
+45	5	No focal problems at this rating	fft | 1100
+45	5	No focal problems at this rating	fft | 1200
+45	5	No focal problems at this rating	fft | 1300
+45	5	No focal problems at this rating	fft | 1400
+45	5	No focal problems at this rating	fft | 1500
+45	5	No focal problems at this rating	fft | 1600
+45	5	No focal problems at this rating	fft | 1800
+45	5	No focal problems at this rating	fft | 2100
+45	5	No focal problems at this rating	flows | 900
+45	5	No focal problems at this rating	flows | 1000
+45	5	No focal problems at this rating	flows | 1200
+45	5	No focal problems at this rating	flows | 1500
+45	5	No focal problems at this rating	graph matchings | 900
+45	5	No focal problems at this rating	graph matchings | 1000
+45	5	No focal problems at this rating	graph matchings | 1500
+45	5	No focal problems at this rating	hashing | 900
+45	5	No focal problems at this rating	hashing | 1000
+45	5	No focal problems at this rating	interactive | 800
+45	5	No co-occurring topics	interactive | 1000
+45	5	No focal problems at this rating	interactive | 1100
+45	5	No focal problems at this rating	matrices | 800
+45	5	No focal problems at this rating	matrices | 1000
+45	5	No focal problems at this rating	matrices | 1100
+45	5	No focal problems at this rating	meet-in-the-middle | 800
+45	5	No focal problems at this rating	meet-in-the-middle | 900
+45	5	No focal problems at this rating	meet-in-the-middle | 1000
+45	5	No focal problems at this rating	meet-in-the-middle | 1100
+45	5	No focal problems at this rating	meet-in-the-middle | 1200
+45	5	No focal problems at this rating	meet-in-the-middle | 1600
+45	5	No focal problems at this rating	meet-in-the-middle | 2000
+45	5	No focal problems at this rating	probabilities | 900
+45	5	No focal problems at this rating	probabilities | 1000
+45	5	No focal problems at this rating	probabilities | 1200
+45	5	No focal problems at this rating	probabilities | 1400
+45	5	No focal problems at this rating	schedules | 1000
+45	5	No focal problems at this rating	schedules | 1500
+45	5	No focal problems at this rating	schedules | 1900
+45	5	No focal problems at this rating	schedules | 2100
+45	5	No focal problems at this rating	schedules | 2200
+45	5	No focal problems at this rating	schedules | 2300
+45	5	No focal problems at this rating	schedules | 2400
+45	5	No focal problems at this rating	schedules | 2600
+45	5	No focal problems at this rating	schedules | 2700
+45	5	No focal problems at this rating	schedules | 2800
+45	5	No focal problems at this rating	schedules | 2900
+45	5	No focal problems at this rating	schedules | 3000
+45	5	No focal problems at this rating	schedules | 3100
+45	5	No focal problems at this rating	schedules | 3200
+45	5	No focal problems at this rating	schedules | 3400
+45	5	No focal problems at this rating	shortest paths | 900
+45	5	No focal problems at this rating	shortest paths | 1200
+45	5	No focal problems at this rating	string suffix structures | 900
+45	5	No focal problems at this rating	string suffix structures | 1000
+45	5	No focal problems at this rating	string suffix structures | 1100
+45	5	No focal problems at this rating	string suffix structures | 1200
+45	5	No focal problems at this rating	string suffix structures | 1300
+45	5	No focal problems at this rating	string suffix structures | 1400
+45	5	No focal problems at this rating	ternary search | 900
+45	5	No focal problems at this rating	ternary search | 1000
+45	5	No focal problems at this rating	ternary search | 1200
+45	5	No focal problems at this rating	ternary search | 2700
+45	5	No focal problems at this rating	ternary search | 2800
+45	5	No focal problems at this rating	ternary search | 2900
+45	5	No focal problems at this rating	ternary search | 3000
+45	5	No focal problems at this rating	ternary search | 3100
+45	5	No focal problems at this rating	ternary search | 3200
+45	5	No focal problems at this rating	ternary search | 3300
+45	5	No focal problems at this rating	ternary search | 3400
+45	5	No focal problems at this rating	trees | 1000

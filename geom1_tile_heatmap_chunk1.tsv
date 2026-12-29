@@ -1,0 +1,3193 @@
+fill	x	y	tooltip	clickSelects	xmin	xmax	ymin	ymax
+#EDF5EA	800	19	"*special | rating 800
+12 / 1128 problems
+1.1% prevalence"	*special | 800	750	850	18.5	19.5
+#F2F7ED	800	5	"2-sat | rating 800
+1 / 1128 problems
+0.1% prevalence"	2-sat | 800	750	850	4.5	5.5
+#ECF5EA	800	31	"binary search | rating 800
+14 / 1128 problems
+1.2% prevalence"	binary search | 800	750	850	30.5	31.5
+#E9F3E8	800	23	"bitmasks | rating 800
+21 / 1128 problems
+1.9% prevalence"	bitmasks | 800	750	850	22.5	23.5
+#86C7B4	800	32	"brute force | rating 800
+207 / 1128 problems
+18.4% prevalence"	brute force | 800	750	850	31.5	32.5
+#F2F7ED	800	3	"chinese remainder theorem | rating 800
+1 / 1128 problems
+0.1% prevalence"	chinese remainder theorem | 800	750	850	2.5	3.5
+#EEF5EB	800	25	"combinatorics | rating 800
+11 / 1128 problems
+1.0% prevalence"	combinatorics | 800	750	850	24.5	25.5
+#F2F7ED	800	1	"communication | rating 800
+0 / 1128 problems
+0.0% prevalence"	communication | 800	750	850	0.5	1.5
+#86C7B4	800	34	"constructive algorithms | rating 800
+207 / 1128 problems
+18.4% prevalence"	constructive algorithms | 800	750	850	33.5	34.5
+#ECF4E9	800	33	"data structures | rating 800
+16 / 1128 problems
+1.4% prevalence"	data structures | 800	750	850	32.5	33.5
+#F0F6EC	800	28	"dfs and similar | rating 800
+4 / 1128 problems
+0.4% prevalence"	dfs and similar | 800	750	850	27.5	28.5
+#F2F7ED	800	18	"divide and conquer | rating 800
+0 / 1128 problems
+0.0% prevalence"	divide and conquer | 800	750	850	17.5	18.5
+#E6F2E7	800	35	"dp | rating 800
+29 / 1128 problems
+2.6% prevalence"	dp | 800	750	850	34.5	35.5
+#F2F7ED	800	21	"dsu | rating 800
+1 / 1128 problems
+0.1% prevalence"	dsu | 800	750	850	20.5	21.5
+#F1F7ED	800	4	"expression parsing | rating 800
+2 / 1128 problems
+0.2% prevalence"	expression parsing | 800	750	850	3.5	4.5
+#F2F7ED	800	10	"fft | rating 800
+0 / 1128 problems
+0.0% prevalence"	fft | 800	750	850	9.5	10.5
+#F1F7ED	800	12	"flows | rating 800
+2 / 1128 problems
+0.2% prevalence"	flows | 800	750	850	11.5	12.5
+#E5F1E6	800	17	"games | rating 800
+33 / 1128 problems
+2.9% prevalence"	games | 800	750	850	16.5	17.5
+#E7F2E7	800	20	"geometry | rating 800
+26 / 1128 problems
+2.3% prevalence"	geometry | 800	750	850	19.5	20.5
+#F1F6EC	800	9	"graph matchings | rating 800
+3 / 1128 problems
+0.3% prevalence"	graph matchings | 800	750	850	8.5	9.5
+#F0F6EC	800	29	"graphs | rating 800
+5 / 1128 problems
+0.4% prevalence"	graphs | 800	750	850	28.5	29.5
+#1E7882	800	38	"greedy | rating 800
+415 / 1128 problems
+36.8% prevalence"	greedy | 800	750	850	37.5	38.5
+#F1F7ED	800	13	"hashing | rating 800
+2 / 1128 problems
+0.2% prevalence"	hashing | 800	750	850	12.5	13.5
+#18566C	800	36	"implementation | rating 800
+502 / 1128 problems
+44.5% prevalence"	implementation | 800	750	850	35.5	36.5
+#F2F7ED	800	16	"interactive | rating 800
+0 / 1128 problems
+0.0% prevalence"	interactive | 800	750	850	15.5	16.5
+#186175	800	37	"math | rating 800
+474 / 1128 problems
+42.0% prevalence"	math | 800	750	850	36.5	37.5
+#F2F7ED	800	11	"matrices | rating 800
+0 / 1128 problems
+0.0% prevalence"	matrices | 800	750	850	10.5	11.5
+#F2F7ED	800	6	"meet-in-the-middle | rating 800
+0 / 1128 problems
+0.0% prevalence"	meet-in-the-middle | 800	750	850	5.5	6.5
+#DAECE0	800	26	"number theory | rating 800
+60 / 1128 problems
+5.3% prevalence"	number theory | 800	750	850	25.5	26.5
+#F1F6EC	800	14	"probabilities | rating 800
+3 / 1128 problems
+0.3% prevalence"	probabilities | 800	750	850	13.5	14.5
+#F1F7ED	800	2	"schedules | rating 800
+2 / 1128 problems
+0.2% prevalence"	schedules | 800	750	850	1.5	2.5
+#F2F7ED	800	15	"shortest paths | rating 800
+1 / 1128 problems
+0.1% prevalence"	shortest paths | 800	750	850	14.5	15.5
+#BDE0D0	800	30	"sortings | rating 800
+124 / 1128 problems
+11.0% prevalence"	sortings | 800	750	850	29.5	30.5
+#F2F7ED	800	8	"string suffix structures | rating 800
+1 / 1128 problems
+0.1% prevalence"	string suffix structures | 800	750	850	7.5	8.5
+#B9DECE	800	24	"strings | rating 800
+130 / 1128 problems
+11.5% prevalence"	strings | 800	750	850	23.5	24.5
+#F1F7ED	800	7	"ternary search | rating 800
+2 / 1128 problems
+0.2% prevalence"	ternary search | 800	750	850	6.5	7.5
+#F2F7ED	800	27	"trees | rating 800
+1 / 1128 problems
+0.1% prevalence"	trees | 800	750	850	26.5	27.5
+#E9F3E8	800	22	"two pointers | rating 800
+21 / 1128 problems
+1.9% prevalence"	two pointers | 800	750	850	21.5	22.5
+#EDF5EA	900	19	"*special | rating 900
+4 / 357 problems
+1.1% prevalence"	*special | 900	850	950	18.5	19.5
+#F2F7ED	900	5	"2-sat | rating 900
+0 / 357 problems
+0.0% prevalence"	2-sat | 900	850	950	4.5	5.5
+#EFF6EC	900	31	"binary search | rating 900
+2 / 357 problems
+0.6% prevalence"	binary search | 900	850	950	30.5	31.5
+#EEF5EB	900	23	"bitmasks | rating 900
+3 / 357 problems
+0.8% prevalence"	bitmasks | 900	850	950	22.5	23.5
+#96CEBC	900	32	"brute force | rating 900
+58 / 357 problems
+16.2% prevalence"	brute force | 900	850	950	31.5	32.5
+#F2F7ED	900	3	"chinese remainder theorem | rating 900
+0 / 357 problems
+0.0% prevalence"	chinese remainder theorem | 900	850	950	2.5	3.5
+#E6F2E7	900	25	"combinatorics | rating 900
+9 / 357 problems
+2.5% prevalence"	combinatorics | 900	850	950	24.5	25.5
+#F2F7ED	900	1	"communication | rating 900
+0 / 357 problems
+0.0% prevalence"	communication | 900	850	950	0.5	1.5
+#90CCB9	900	34	"constructive algorithms | rating 900
+61 / 357 problems
+17.1% prevalence"	constructive algorithms | 900	850	950	33.5	34.5
+#E8F3E7	900	33	"data structures | rating 900
+8 / 357 problems
+2.2% prevalence"	data structures | 900	850	950	32.5	33.5
+#EDF5EA	900	28	"dfs and similar | rating 900
+4 / 357 problems
+1.1% prevalence"	dfs and similar | 900	850	950	27.5	28.5
+#F2F7ED	900	18	"divide and conquer | rating 900
+0 / 357 problems
+0.0% prevalence"	divide and conquer | 900	850	950	17.5	18.5
+#DDEEE2	900	35	"dp | rating 900
+16 / 357 problems
+4.5% prevalence"	dp | 900	850	950	34.5	35.5
+#F2F7ED	900	21	"dsu | rating 900
+0 / 357 problems
+0.0% prevalence"	dsu | 900	850	950	20.5	21.5
+#F2F7ED	900	4	"expression parsing | rating 900
+0 / 357 problems
+0.0% prevalence"	expression parsing | 900	850	950	3.5	4.5
+#F2F7ED	900	10	"fft | rating 900
+0 / 357 problems
+0.0% prevalence"	fft | 900	850	950	9.5	10.5
+#F2F7ED	900	12	"flows | rating 900
+0 / 357 problems
+0.0% prevalence"	flows | 900	850	950	11.5	12.5
+#E8F3E7	900	17	"games | rating 900
+8 / 357 problems
+2.2% prevalence"	games | 900	850	950	16.5	17.5
+#E9F3E8	900	20	"geometry | rating 900
+7 / 357 problems
+2.0% prevalence"	geometry | 900	850	950	19.5	20.5
+#F2F7ED	900	9	"graph matchings | rating 900
+0 / 357 problems
+0.0% prevalence"	graph matchings | 900	850	950	8.5	9.5
+#EEF5EB	900	29	"graphs | rating 900
+3 / 357 problems
+0.8% prevalence"	graphs | 900	850	950	28.5	29.5
+#1B717F	900	38	"greedy | rating 900
+137 / 357 problems
+38.4% prevalence"	greedy | 900	850	950	37.5	38.5
+#F2F7ED	900	13	"hashing | rating 900
+0 / 357 problems
+0.0% prevalence"	hashing | 900	850	950	12.5	13.5
+#184C65	900	36	"implementation | rating 900
+167 / 357 problems
+46.8% prevalence"	implementation | 900	850	950	35.5	36.5
+#F1F6EC	900	16	"interactive | rating 900
+1 / 357 problems
+0.3% prevalence"	interactive | 900	850	950	15.5	16.5
+#196F7E	900	37	"math | rating 900
+139 / 357 problems
+38.9% prevalence"	math | 900	850	950	36.5	37.5
+#F1F6EC	900	11	"matrices | rating 900
+1 / 357 problems
+0.3% prevalence"	matrices | 900	850	950	10.5	11.5
+#F2F7ED	900	6	"meet-in-the-middle | rating 900
+0 / 357 problems
+0.0% prevalence"	meet-in-the-middle | 900	850	950	5.5	6.5
+#CFE8DA	900	26	"number theory | rating 900
+27 / 357 problems
+7.6% prevalence"	number theory | 900	850	950	25.5	26.5
+#F2F7ED	900	14	"probabilities | rating 900
+0 / 357 problems
+0.0% prevalence"	probabilities | 900	850	950	13.5	14.5
+#F1F6EC	900	2	"schedules | rating 900
+1 / 357 problems
+0.3% prevalence"	schedules | 900	850	950	1.5	2.5
+#F2F7ED	900	15	"shortest paths | rating 900
+0 / 357 problems
+0.0% prevalence"	shortest paths | 900	850	950	14.5	15.5
+#AFDAC9	900	30	"sortings | rating 900
+46 / 357 problems
+12.9% prevalence"	sortings | 900	850	950	29.5	30.5
+#F2F7ED	900	8	"string suffix structures | rating 900
+0 / 357 problems
+0.0% prevalence"	string suffix structures | 900	850	950	7.5	8.5
+#B9DECE	900	24	"strings | rating 900
+41 / 357 problems
+11.5% prevalence"	strings | 900	850	950	23.5	24.5
+#F2F7ED	900	7	"ternary search | rating 900
+0 / 357 problems
+0.0% prevalence"	ternary search | 900	850	950	6.5	7.5
+#EFF6EC	900	27	"trees | rating 900
+2 / 357 problems
+0.6% prevalence"	trees | 900	850	950	26.5	27.5
+#EDF5EA	900	22	"two pointers | rating 900
+4 / 357 problems
+1.1% prevalence"	two pointers | 900	850	950	21.5	22.5
+#EAF4E9	1000	19	"*special | rating 1000
+7 / 419 problems
+1.7% prevalence"	*special | 1000	950	1050	18.5	19.5
+#F2F7ED	1000	5	"2-sat | rating 1000
+0 / 419 problems
+0.0% prevalence"	2-sat | 1000	950	1050	4.5	5.5
+#E5F1E6	1000	31	"binary search | rating 1000
+12 / 419 problems
+2.9% prevalence"	binary search | 1000	950	1050	30.5	31.5
+#E8F3E8	1000	23	"bitmasks | rating 1000
+9 / 419 problems
+2.1% prevalence"	bitmasks | 1000	950	1050	22.5	23.5
+#72BEAB	1000	32	"brute force | rating 1000
+88 / 419 problems
+21.0% prevalence"	brute force | 1000	950	1050	31.5	32.5
+#F1F7EC	1000	3	"chinese remainder theorem | rating 1000
+1 / 419 problems
+0.2% prevalence"	chinese remainder theorem | 1000	950	1050	2.5	3.5
+#EBF4E9	1000	25	"combinatorics | rating 1000
+6 / 419 problems
+1.4% prevalence"	combinatorics | 1000	950	1050	24.5	25.5
+#F2F7ED	1000	1	"communication | rating 1000
+0 / 419 problems
+0.0% prevalence"	communication | 1000	950	1050	0.5	1.5
+#74BFAC	1000	34	"constructive algorithms | rating 1000
+87 / 419 problems
+20.8% prevalence"	constructive algorithms | 1000	950	1050	33.5	34.5
+#DFEFE3	1000	33	"data structures | rating 1000
+17 / 419 problems
+4.1% prevalence"	data structures | 1000	950	1050	32.5	33.5
+#EDF5EA	1000	28	"dfs and similar | rating 1000
+5 / 419 problems
+1.2% prevalence"	dfs and similar | 1000	950	1050	27.5	28.5
+#F2F7ED	1000	18	"divide and conquer | rating 1000
+0 / 419 problems
+0.0% prevalence"	divide and conquer | 1000	950	1050	17.5	18.5
+#DFEFE3	1000	35	"dp | rating 1000
+17 / 419 problems
+4.1% prevalence"	dp | 1000	950	1050	34.5	35.5
+#F1F7EC	1000	21	"dsu | rating 1000
+1 / 419 problems
+0.2% prevalence"	dsu | 1000	950	1050	20.5	21.5
+#F2F7ED	1000	4	"expression parsing | rating 1000
+0 / 419 problems
+0.0% prevalence"	expression parsing | 1000	950	1050	3.5	4.5
+#F1F7EC	1000	10	"fft | rating 1000
+1 / 419 problems
+0.2% prevalence"	fft | 1000	950	1050	9.5	10.5
+#F2F7ED	1000	12	"flows | rating 1000
+0 / 419 problems
+0.0% prevalence"	flows | 1000	950	1050	11.5	12.5
+#EDF5EA	1000	17	"games | rating 1000
+5 / 419 problems
+1.2% prevalence"	games | 1000	950	1050	16.5	17.5
+#E7F2E7	1000	20	"geometry | rating 1000
+10 / 419 problems
+2.4% prevalence"	geometry | 1000	950	1050	19.5	20.5
+#F2F7ED	1000	9	"graph matchings | rating 1000
+0 / 419 problems
+0.0% prevalence"	graph matchings | 1000	950	1050	8.5	9.5
+#EFF6EB	1000	29	"graphs | rating 1000
+3 / 419 problems
+0.7% prevalence"	graphs | 1000	950	1050	28.5	29.5
+#1D7681	1000	38	"greedy | rating 1000
+156 / 419 problems
+37.2% prevalence"	greedy | 1000	950	1050	37.5	38.5
+#F2F7ED	1000	13	"hashing | rating 1000
+0 / 419 problems
+0.0% prevalence"	hashing | 1000	950	1050	12.5	13.5
+#18586E	1000	36	"implementation | rating 1000
+185 / 419 problems
+44.2% prevalence"	implementation | 1000	950	1050	35.5	36.5
+#F1F7EC	1000	16	"interactive | rating 1000
+1 / 419 problems
+0.2% prevalence"	interactive | 1000	950	1050	15.5	16.5
+#238588	1000	37	"math | rating 1000
+142 / 419 problems
+33.9% prevalence"	math | 1000	950	1050	36.5	37.5
+#F2F7ED	1000	11	"matrices | rating 1000
+0 / 419 problems
+0.0% prevalence"	matrices | 1000	950	1050	10.5	11.5
+#F2F7ED	1000	6	"meet-in-the-middle | rating 1000
+0 / 419 problems
+0.0% prevalence"	meet-in-the-middle | 1000	950	1050	5.5	6.5
+#D2E9DC	1000	26	"number theory | rating 1000
+29 / 419 problems
+6.9% prevalence"	number theory | 1000	950	1050	25.5	26.5
+#F2F7ED	1000	14	"probabilities | rating 1000
+0 / 419 problems
+0.0% prevalence"	probabilities | 1000	950	1050	13.5	14.5
+#F2F7ED	1000	2	"schedules | rating 1000
+0 / 419 problems
+0.0% prevalence"	schedules | 1000	950	1050	1.5	2.5
+#F1F7EC	1000	15	"shortest paths | rating 1000
+1 / 419 problems
+0.2% prevalence"	shortest paths | 1000	950	1050	14.5	15.5
+#B6DDCD	1000	30	"sortings | rating 1000
+50 / 419 problems
+11.9% prevalence"	sortings | 1000	950	1050	29.5	30.5
+#F2F7ED	1000	8	"string suffix structures | rating 1000
+0 / 419 problems
+0.0% prevalence"	string suffix structures | 1000	950	1050	7.5	8.5
+#C6E4D5	1000	24	"strings | rating 1000
+40 / 419 problems
+9.5% prevalence"	strings | 1000	950	1050	23.5	24.5
+#F2F7ED	1000	7	"ternary search | rating 1000
+0 / 419 problems
+0.0% prevalence"	ternary search | 1000	950	1050	6.5	7.5
+#F2F7ED	1000	27	"trees | rating 1000
+0 / 419 problems
+0.0% prevalence"	trees | 1000	950	1050	26.5	27.5
+#E6F2E6	1000	22	"two pointers | rating 1000
+11 / 419 problems
+2.6% prevalence"	two pointers | 1000	950	1050	21.5	22.5
+#E5F1E6	1100	19	"*special | rating 1100
+13 / 453 problems
+2.9% prevalence"	*special | 1100	1050	1150	18.5	19.5
+#F2F7ED	1100	5	"2-sat | rating 1100
+0 / 453 problems
+0.0% prevalence"	2-sat | 1100	1050	1150	4.5	5.5
+#D2E9DB	1100	31	"binary search | rating 1100
+32 / 453 problems
+7.1% prevalence"	binary search | 1100	1050	1150	30.5	31.5
+#DDEEE1	1100	23	"bitmasks | rating 1100
+21 / 453 problems
+4.6% prevalence"	bitmasks | 1100	1050	1150	22.5	23.5
+#75C0AC	1100	32	"brute force | rating 1100
+93 / 453 problems
+20.5% prevalence"	brute force | 1100	1050	1150	31.5	32.5
+#F2F7ED	1100	3	"chinese remainder theorem | rating 1100
+0 / 453 problems
+0.0% prevalence"	chinese remainder theorem | 1100	1050	1150	2.5	3.5
+#E8F3E7	1100	25	"combinatorics | rating 1100
+10 / 453 problems
+2.2% prevalence"	combinatorics | 1100	1050	1150	24.5	25.5
+#F2F7ED	1100	1	"communication | rating 1100
+0 / 453 problems
+0.0% prevalence"	communication | 1100	1050	1150	0.5	1.5
+#81C5B2	1100	34	"constructive algorithms | rating 1100
+86 / 453 problems
+19.0% prevalence"	constructive algorithms | 1100	1050	1150	33.5	34.5
+#D2E9DB	1100	33	"data structures | rating 1100
+32 / 453 problems
+7.1% prevalence"	data structures | 1100	1050	1150	32.5	33.5
+#EBF4E9	1100	28	"dfs and similar | rating 1100
+7 / 453 problems
+1.5% prevalence"	dfs and similar | 1100	1050	1150	27.5	28.5
+#F2F7ED	1100	18	"divide and conquer | rating 1100
+0 / 453 problems
+0.0% prevalence"	divide and conquer | 1100	1050	1150	17.5	18.5
+#CAE6D7	1100	35	"dp | rating 1100
+39 / 453 problems
+8.6% prevalence"	dp | 1100	1050	1150	34.5	35.5
+#EDF5EA	1100	21	"dsu | rating 1100
+5 / 453 problems
+1.1% prevalence"	dsu | 1100	1050	1150	20.5	21.5
+#F1F7EC	1100	4	"expression parsing | rating 1100
+1 / 453 problems
+0.2% prevalence"	expression parsing | 1100	1050	1150	3.5	4.5
+#F2F7ED	1100	10	"fft | rating 1100
+0 / 453 problems
+0.0% prevalence"	fft | 1100	1050	1150	9.5	10.5
+#F1F7EC	1100	12	"flows | rating 1100
+1 / 453 problems
+0.2% prevalence"	flows | 1100	1050	1150	11.5	12.5
+#E3F0E5	1100	17	"games | rating 1100
+15 / 453 problems
+3.3% prevalence"	games | 1100	1050	1150	16.5	17.5
+#E7F2E7	1100	20	"geometry | rating 1100
+11 / 453 problems
+2.4% prevalence"	geometry | 1100	1050	1150	19.5	20.5
+#F0F6EC	1100	9	"graph matchings | rating 1100
+2 / 453 problems
+0.4% prevalence"	graph matchings | 1100	1050	1150	8.5	9.5
+#E9F3E8	1100	29	"graphs | rating 1100
+9 / 453 problems
+2.0% prevalence"	graphs | 1100	1050	1150	28.5	29.5
+#185F74	1100	38	"greedy | rating 1100
+192 / 453 problems
+42.4% prevalence"	greedy | 1100	1050	1150	37.5	38.5
+#F1F7EC	1100	13	"hashing | rating 1100
+1 / 453 problems
+0.2% prevalence"	hashing | 1100	1050	1150	12.5	13.5
+#186478	1100	36	"implementation | rating 1100
+187 / 453 problems
+41.3% prevalence"	implementation | 1100	1050	1150	35.5	36.5
+#F2F7ED	1100	16	"interactive | rating 1100
+0 / 453 problems
+0.0% prevalence"	interactive | 1100	1050	1150	15.5	16.5
+#1E7882	1100	37	"math | rating 1100
+167 / 453 problems
+36.9% prevalence"	math | 1100	1050	1150	36.5	37.5
+#F2F7ED	1100	11	"matrices | rating 1100
+0 / 453 problems
+0.0% prevalence"	matrices | 1100	1050	1150	10.5	11.5
+#F2F7ED	1100	6	"meet-in-the-middle | rating 1100
+0 / 453 problems
+0.0% prevalence"	meet-in-the-middle | 1100	1050	1150	5.5	6.5
+#CDE7D9	1100	26	"number theory | rating 1100
+36 / 453 problems
+7.9% prevalence"	number theory | 1100	1050	1150	25.5	26.5
+#F0F6EC	1100	14	"probabilities | rating 1100
+2 / 453 problems
+0.4% prevalence"	probabilities | 1100	1050	1150	13.5	14.5
+#F1F7EC	1100	2	"schedules | rating 1100
+1 / 453 problems
+0.2% prevalence"	schedules | 1100	1050	1150	1.5	2.5
+#EFF6EB	1100	15	"shortest paths | rating 1100
+3 / 453 problems
+0.7% prevalence"	shortest paths | 1100	1050	1150	14.5	15.5
+#94CDBB	1100	30	"sortings | rating 1100
+75 / 453 problems
+16.6% prevalence"	sortings | 1100	1050	1150	29.5	30.5
+#F2F7ED	1100	8	"string suffix structures | rating 1100
+0 / 453 problems
+0.0% prevalence"	string suffix structures | 1100	1050	1150	7.5	8.5
+#C5E4D5	1100	24	"strings | rating 1100
+44 / 453 problems
+9.7% prevalence"	strings | 1100	1050	1150	23.5	24.5
+#F1F7EC	1100	7	"ternary search | rating 1100
+1 / 453 problems
+0.2% prevalence"	ternary search | 1100	1050	1150	6.5	7.5
+#F0F6EC	1100	27	"trees | rating 1100
+2 / 453 problems
+0.4% prevalence"	trees | 1100	1050	1150	26.5	27.5
+#DCEDE1	1100	22	"two pointers | rating 1100
+22 / 453 problems
+4.9% prevalence"	two pointers | 1100	1050	1150	21.5	22.5
+#E4F1E5	1200	19	"*special | rating 1200
+14 / 468 problems
+3.0% prevalence"	*special | 1200	1150	1250	18.5	19.5
+#F2F7ED	1200	5	"2-sat | rating 1200
+0 / 468 problems
+0.0% prevalence"	2-sat | 1200	1150	1250	4.5	5.5
+#C9E5D7	1200	31	"binary search | rating 1200
+42 / 468 problems
+9.0% prevalence"	binary search | 1200	1150	1250	30.5	31.5
+#E2F0E4	1200	23	"bitmasks | rating 1200
+16 / 468 problems
+3.4% prevalence"	bitmasks | 1200	1150	1250	22.5	23.5
+#6DBAA8	1200	32	"brute force | rating 1200
+102 / 468 problems
+21.8% prevalence"	brute force | 1200	1150	1250	31.5	32.5
+#F2F7ED	1200	3	"chinese remainder theorem | rating 1200
+0 / 468 problems
+0.0% prevalence"	chinese remainder theorem | 1200	1150	1250	2.5	3.5
+#EBF4E9	1200	25	"combinatorics | rating 1200
+7 / 468 problems
+1.5% prevalence"	combinatorics | 1200	1150	1250	24.5	25.5
+#F2F7ED	1200	1	"communication | rating 1200
+0 / 468 problems
+0.0% prevalence"	communication | 1200	1150	1250	0.5	1.5
+#61B3A3	1200	34	"constructive algorithms | rating 1200
+110 / 468 problems
+23.5% prevalence"	constructive algorithms | 1200	1150	1250	33.5	34.5
+#D1E8DB	1200	33	"data structures | rating 1200
+34 / 468 problems
+7.3% prevalence"	data structures | 1200	1150	1250	32.5	33.5
+#E4F1E5	1200	28	"dfs and similar | rating 1200
+14 / 468 problems
+3.0% prevalence"	dfs and similar | 1200	1150	1250	27.5	28.5
+#F1F7EC	1200	18	"divide and conquer | rating 1200
+1 / 468 problems
+0.2% prevalence"	divide and conquer | 1200	1150	1250	17.5	18.5
+#C8E5D6	1200	35	"dp | rating 1200
+43 / 468 problems
+9.2% prevalence"	dp | 1200	1150	1250	34.5	35.5
+#ECF4EA	1200	21	"dsu | rating 1200
+6 / 468 problems
+1.3% prevalence"	dsu | 1200	1150	1250	20.5	21.5
+#F2F7ED	1200	4	"expression parsing | rating 1200
+0 / 468 problems
+0.0% prevalence"	expression parsing | 1200	1150	1250	3.5	4.5
+#F2F7ED	1200	10	"fft | rating 1200
+0 / 468 problems
+0.0% prevalence"	fft | 1200	1150	1250	9.5	10.5
+#F2F7ED	1200	12	"flows | rating 1200
+0 / 468 problems
+0.0% prevalence"	flows | 1200	1150	1250	11.5	12.5
+#E3F1E5	1200	17	"games | rating 1200
+15 / 468 problems
+3.2% prevalence"	games | 1200	1150	1250	16.5	17.5
+#E7F2E7	1200	20	"geometry | rating 1200
+11 / 468 problems
+2.4% prevalence"	geometry | 1200	1150	1250	19.5	20.5
+#F1F7EC	1200	9	"graph matchings | rating 1200
+1 / 468 problems
+0.2% prevalence"	graph matchings | 1200	1150	1250	8.5	9.5
+#E6F2E7	1200	29	"graphs | rating 1200
+12 / 468 problems
+2.6% prevalence"	graphs | 1200	1150	1250	28.5	29.5
+#185B70	1200	38	"greedy | rating 1200
+203 / 468 problems
+43.4% prevalence"	greedy | 1200	1150	1250	37.5	38.5
+#EFF6EB	1200	13	"hashing | rating 1200
+3 / 468 problems
+0.6% prevalence"	hashing | 1200	1150	1250	12.5	13.5
+#185B70	1200	36	"implementation | rating 1200
+203 / 468 problems
+43.4% prevalence"	implementation | 1200	1150	1250	35.5	36.5
+#F1F7EC	1200	16	"interactive | rating 1200
+1 / 468 problems
+0.2% prevalence"	interactive | 1200	1150	1250	15.5	16.5
+#258B8A	1200	37	"math | rating 1200
+153 / 468 problems
+32.7% prevalence"	math | 1200	1150	1250	36.5	37.5
+#F1F7EC	1200	11	"matrices | rating 1200
+1 / 468 problems
+0.2% prevalence"	matrices | 1200	1150	1250	10.5	11.5
+#F2F7ED	1200	6	"meet-in-the-middle | rating 1200
+0 / 468 problems
+0.0% prevalence"	meet-in-the-middle | 1200	1150	1250	5.5	6.5
+#CEE7D9	1200	26	"number theory | rating 1200
+37 / 468 problems
+7.9% prevalence"	number theory | 1200	1150	1250	25.5	26.5
+#F2F7ED	1200	14	"probabilities | rating 1200
+0 / 468 problems
+0.0% prevalence"	probabilities | 1200	1150	1250	13.5	14.5
+#F1F7EC	1200	2	"schedules | rating 1200
+1 / 468 problems
+0.2% prevalence"	schedules | 1200	1150	1250	1.5	2.5
+#F2F7ED	1200	15	"shortest paths | rating 1200
+0 / 468 problems
+0.0% prevalence"	shortest paths | 1200	1150	1250	14.5	15.5
+#94CEBB	1200	30	"sortings | rating 1200
+77 / 468 problems
+16.5% prevalence"	sortings | 1200	1150	1250	29.5	30.5
+#F2F7ED	1200	8	"string suffix structures | rating 1200
+0 / 468 problems
+0.0% prevalence"	string suffix structures | 1200	1150	1250	7.5	8.5
+#CFE8DA	1200	24	"strings | rating 1200
+36 / 468 problems
+7.7% prevalence"	strings | 1200	1150	1250	23.5	24.5
+#F2F7ED	1200	7	"ternary search | rating 1200
+0 / 468 problems
+0.0% prevalence"	ternary search | 1200	1150	1250	6.5	7.5
+#EDF5EA	1200	27	"trees | rating 1200
+5 / 468 problems
+1.1% prevalence"	trees | 1200	1150	1250	26.5	27.5
+#D3E9DC	1200	22	"two pointers | rating 1200
+32 / 468 problems
+6.8% prevalence"	two pointers | 1200	1150	1250	21.5	22.5
+#E3F0E5	1300	19	"*special | rating 1300
+16 / 481 problems
+3.3% prevalence"	*special | 1300	1250	1350	18.5	19.5
+#F2F7ED	1300	5	"2-sat | rating 1300
+0 / 481 problems
+0.0% prevalence"	2-sat | 1300	1250	1350	4.5	5.5
+#B8DECE	1300	31	"binary search | rating 1300
+56 / 481 problems
+11.6% prevalence"	binary search | 1300	1250	1350	30.5	31.5
+#D5EBDD	1300	23	"bitmasks | rating 1300
+30 / 481 problems
+6.2% prevalence"	bitmasks | 1300	1250	1350	22.5	23.5
+#8AC9B6	1300	32	"brute force | rating 1300
+86 / 481 problems
+17.9% prevalence"	brute force | 1300	1250	1350	31.5	32.5
+#F1F7EC	1300	3	"chinese remainder theorem | rating 1300
+1 / 481 problems
+0.2% prevalence"	chinese remainder theorem | 1300	1250	1350	2.5	3.5
+#DDEEE1	1300	25	"combinatorics | rating 1300
+22 / 481 problems
+4.6% prevalence"	combinatorics | 1300	1250	1350	24.5	25.5
+#F2F7ED	1300	1	"communication | rating 1300
+0 / 481 problems
+0.0% prevalence"	communication | 1300	1250	1350	0.5	1.5
+#79C2AE	1300	34	"constructive algorithms | rating 1300
+96 / 481 problems
+20.0% prevalence"	constructive algorithms | 1300	1250	1350	33.5	34.5
+#D0E8DA	1300	33	"data structures | rating 1300
+36 / 481 problems
+7.5% prevalence"	data structures | 1300	1250	1350	32.5	33.5
+#DDEEE1	1300	28	"dfs and similar | rating 1300
+22 / 481 problems
+4.6% prevalence"	dfs and similar | 1300	1250	1350	27.5	28.5
+#F1F7EC	1300	18	"divide and conquer | rating 1300
+1 / 481 problems
+0.2% prevalence"	divide and conquer | 1300	1250	1350	17.5	18.5
+#B0DACA	1300	35	"dp | rating 1300
+61 / 481 problems
+12.7% prevalence"	dp | 1300	1250	1350	34.5	35.5
+#E7F2E7	1300	21	"dsu | rating 1300
+12 / 481 problems
+2.5% prevalence"	dsu | 1300	1250	1350	20.5	21.5
+#F0F6EC	1300	4	"expression parsing | rating 1300
+2 / 481 problems
+0.4% prevalence"	expression parsing | 1300	1250	1350	3.5	4.5
+#F2F7ED	1300	10	"fft | rating 1300
+0 / 481 problems
+0.0% prevalence"	fft | 1300	1250	1350	9.5	10.5
+#F1F7EC	1300	12	"flows | rating 1300
+1 / 481 problems
+0.2% prevalence"	flows | 1300	1250	1350	11.5	12.5
+#E6F2E6	1300	17	"games | rating 1300
+13 / 481 problems
+2.7% prevalence"	games | 1300	1250	1350	16.5	17.5
+#EBF4E9	1300	20	"geometry | rating 1300
+7 / 481 problems
+1.5% prevalence"	geometry | 1300	1250	1350	19.5	20.5
+#F1F7EC	1300	9	"graph matchings | rating 1300
+1 / 481 problems
+0.2% prevalence"	graph matchings | 1300	1250	1350	8.5	9.5
+#DAEDE0	1300	29	"graphs | rating 1300
+25 / 481 problems
+5.2% prevalence"	graphs | 1300	1250	1350	28.5	29.5
+#186679	1300	38	"greedy | rating 1300
+197 / 481 problems
+41.0% prevalence"	greedy | 1300	1250	1350	37.5	38.5
+#EDF5EA	1300	13	"hashing | rating 1300
+5 / 481 problems
+1.0% prevalence"	hashing | 1300	1250	1350	12.5	13.5
+#176A7C	1300	36	"implementation | rating 1300
+192 / 481 problems
+39.9% prevalence"	implementation | 1300	1250	1350	35.5	36.5
+#EFF6EB	1300	16	"interactive | rating 1300
+3 / 481 problems
+0.6% prevalence"	interactive | 1300	1250	1350	15.5	16.5
+#207D84	1300	37	"math | rating 1300
+172 / 481 problems
+35.8% prevalence"	math | 1300	1250	1350	36.5	37.5
+#F1F7EC	1300	11	"matrices | rating 1300
+1 / 481 problems
+0.2% prevalence"	matrices | 1300	1250	1350	10.5	11.5
+#F1F7EC	1300	6	"meet-in-the-middle | rating 1300
+1 / 481 problems
+0.2% prevalence"	meet-in-the-middle | 1300	1250	1350	5.5	6.5
+#C7E4D6	1300	26	"number theory | rating 1300
+45 / 481 problems
+9.4% prevalence"	number theory | 1300	1250	1350	25.5	26.5
+#F0F6EC	1300	14	"probabilities | rating 1300
+2 / 481 problems
+0.4% prevalence"	probabilities | 1300	1250	1350	13.5	14.5
+#F1F7EC	1300	2	"schedules | rating 1300
+1 / 481 problems
+0.2% prevalence"	schedules | 1300	1250	1350	1.5	2.5
+#EEF5EB	1300	15	"shortest paths | rating 1300
+4 / 481 problems
+0.8% prevalence"	shortest paths | 1300	1250	1350	14.5	15.5
+#B7DDCD	1300	30	"sortings | rating 1300
+57 / 481 problems
+11.9% prevalence"	sortings | 1300	1250	1350	29.5	30.5
+#F2F7ED	1300	8	"string suffix structures | rating 1300
+0 / 481 problems
+0.0% prevalence"	string suffix structures | 1300	1250	1350	7.5	8.5
+#D1E8DB	1300	24	"strings | rating 1300
+35 / 481 problems
+7.3% prevalence"	strings | 1300	1250	1350	23.5	24.5
+#F1F7EC	1300	7	"ternary search | rating 1300
+1 / 481 problems
+0.2% prevalence"	ternary search | 1300	1250	1350	6.5	7.5
+#E8F3E8	1300	27	"trees | rating 1300
+10 / 481 problems
+2.1% prevalence"	trees | 1300	1250	1350	26.5	27.5
+#D3EADC	1300	22	"two pointers | rating 1300
+32 / 481 problems
+6.7% prevalence"	two pointers | 1300	1250	1350	21.5	22.5
+#D7EBDE	1400	19	"*special | rating 1400
+28 / 471 problems
+5.9% prevalence"	*special | 1400	1350	1450	18.5	19.5
+#F1F7EC	1400	5	"2-sat | rating 1400
+1 / 471 problems
+0.2% prevalence"	2-sat | 1400	1350	1450	4.5	5.5
+#B6DDCD	1400	31	"binary search | rating 1400
+56 / 471 problems
+11.9% prevalence"	binary search | 1400	1350	1450	30.5	31.5
+#DDEEE1	1400	23	"bitmasks | rating 1400
+22 / 471 problems
+4.7% prevalence"	bitmasks | 1400	1350	1450	22.5	23.5
+#75BFAC	1400	32	"brute force | rating 1400
+97 / 471 problems
+20.6% prevalence"	brute force | 1400	1350	1450	31.5	32.5
+#F2F7ED	1400	3	"chinese remainder theorem | rating 1400
+0 / 471 problems
+0.0% prevalence"	chinese remainder theorem | 1400	1350	1450	2.5	3.5
+#DDEEE1	1400	25	"combinatorics | rating 1400
+22 / 471 problems
+4.7% prevalence"	combinatorics | 1400	1350	1450	24.5	25.5
+#F2F7ED	1400	1	"communication | rating 1400
+0 / 471 problems
+0.0% prevalence"	communication | 1400	1350	1450	0.5	1.5
+#6CBAA8	1400	34	"constructive algorithms | rating 1400
+103 / 471 problems
+21.9% prevalence"	constructive algorithms | 1400	1350	1450	33.5	34.5
+#A8D6C5	1400	33	"data structures | rating 1400
+65 / 471 problems
+13.8% prevalence"	data structures | 1400	1350	1450	32.5	33.5
+#D6EBDE	1400	28	"dfs and similar | rating 1400
+29 / 471 problems
+6.2% prevalence"	dfs and similar | 1400	1350	1450	27.5	28.5
+#F1F7EC	1400	18	"divide and conquer | rating 1400
+1 / 471 problems
+0.2% prevalence"	divide and conquer | 1400	1350	1450	17.5	18.5
+#AFD9C9	1400	35	"dp | rating 1400
+61 / 471 problems
+13.0% prevalence"	dp | 1400	1350	1450	34.5	35.5
+#E3F1E5	1400	21	"dsu | rating 1400
+15 / 471 problems
+3.2% prevalence"	dsu | 1400	1350	1450	20.5	21.5
+#F0F6EC	1400	4	"expression parsing | rating 1400
+2 / 471 problems
+0.4% prevalence"	expression parsing | 1400	1350	1450	3.5	4.5
+#F2F7ED	1400	10	"fft | rating 1400
+0 / 471 problems
+0.0% prevalence"	fft | 1400	1350	1450	9.5	10.5
+#F1F7EC	1400	12	"flows | rating 1400
+1 / 471 problems
+0.2% prevalence"	flows | 1400	1350	1450	11.5	12.5
+#DFEFE2	1400	17	"games | rating 1400
+20 / 471 problems
+4.2% prevalence"	games | 1400	1350	1450	16.5	17.5
+#E5F1E6	1400	20	"geometry | rating 1400
+13 / 471 problems
+2.8% prevalence"	geometry | 1400	1350	1450	19.5	20.5
+#F1F7EC	1400	9	"graph matchings | rating 1400
+1 / 471 problems
+0.2% prevalence"	graph matchings | 1400	1350	1450	8.5	9.5
+#D4EADC	1400	29	"graphs | rating 1400
+31 / 471 problems
+6.6% prevalence"	graphs | 1400	1350	1450	28.5	29.5
+#18586E	1400	38	"greedy | rating 1400
+208 / 471 problems
+44.2% prevalence"	greedy | 1400	1350	1450	37.5	38.5
+#EEF5EB	1400	13	"hashing | rating 1400
+4 / 471 problems
+0.8% prevalence"	hashing | 1400	1350	1450	12.5	13.5
+#1A6F7E	1400	36	"implementation | rating 1400
+183 / 471 problems
+38.9% prevalence"	implementation | 1400	1350	1450	35.5	36.5
+#E9F3E8	1400	16	"interactive | rating 1400
+9 / 471 problems
+1.9% prevalence"	interactive | 1400	1350	1450	15.5	16.5
+#238487	1400	37	"math | rating 1400
+161 / 471 problems
+34.2% prevalence"	math | 1400	1350	1450	36.5	37.5
+#F0F6EC	1400	11	"matrices | rating 1400
+2 / 471 problems
+0.4% prevalence"	matrices | 1400	1350	1450	10.5	11.5
+#F1F7EC	1400	6	"meet-in-the-middle | rating 1400
+1 / 471 problems
+0.2% prevalence"	meet-in-the-middle | 1400	1350	1450	5.5	6.5
+#CAE6D7	1400	26	"number theory | rating 1400
+41 / 471 problems
+8.7% prevalence"	number theory | 1400	1350	1450	25.5	26.5
+#F2F7ED	1400	14	"probabilities | rating 1400
+0 / 471 problems
+0.0% prevalence"	probabilities | 1400	1350	1450	13.5	14.5
+#F0F6EC	1400	2	"schedules | rating 1400
+2 / 471 problems
+0.4% prevalence"	schedules | 1400	1350	1450	1.5	2.5
+#EEF5EB	1400	15	"shortest paths | rating 1400
+4 / 471 problems
+0.8% prevalence"	shortest paths | 1400	1350	1450	14.5	15.5
+#90CCB9	1400	30	"sortings | rating 1400
+80 / 471 problems
+17.0% prevalence"	sortings | 1400	1350	1450	29.5	30.5
+#F2F7ED	1400	8	"string suffix structures | rating 1400
+0 / 471 problems
+0.0% prevalence"	string suffix structures | 1400	1350	1450	7.5	8.5
+#D5EADD	1400	24	"strings | rating 1400
+30 / 471 problems
+6.4% prevalence"	strings | 1400	1350	1450	23.5	24.5
+#EDF5EA	1400	7	"ternary search | rating 1400
+5 / 471 problems
+1.1% prevalence"	ternary search | 1400	1350	1450	6.5	7.5
+#E6F2E7	1400	27	"trees | rating 1400
+12 / 471 problems
+2.5% prevalence"	trees | 1400	1350	1450	26.5	27.5
+#CEE7D9	1400	22	"two pointers | rating 1400
+37 / 471 problems
+7.9% prevalence"	two pointers | 1400	1350	1450	21.5	22.5
+#DAEDE0	1500	19	"*special | rating 1500
+25 / 477 problems
+5.2% prevalence"	*special | 1500	1450	1550	18.5	19.5
+#F0F6EC	1500	5	"2-sat | rating 1500
+2 / 477 problems
+0.4% prevalence"	2-sat | 1500	1450	1550	4.5	5.5
+#9CD1BF	1500	31	"binary search | rating 1500
+74 / 477 problems
+15.5% prevalence"	binary search | 1500	1450	1550	30.5	31.5
+#DCEDE1	1500	23	"bitmasks | rating 1500
+23 / 477 problems
+4.8% prevalence"	bitmasks | 1500	1450	1550	22.5	23.5
+#67B6A6	1500	32	"brute force | rating 1500
+108 / 477 problems
+22.6% prevalence"	brute force | 1500	1450	1550	31.5	32.5
+#F2F7ED	1500	3	"chinese remainder theorem | rating 1500
+0 / 477 problems
+0.0% prevalence"	chinese remainder theorem | 1500	1450	1550	2.5	3.5
+#D6EBDE	1500	25	"combinatorics | rating 1500
+29 / 477 problems
+6.1% prevalence"	combinatorics | 1500	1450	1550	24.5	25.5
+#F2F7ED	1500	1	"communication | rating 1500
+0 / 477 problems
+0.0% prevalence"	communication | 1500	1450	1550	0.5	1.5
+#84C6B3	1500	34	"constructive algorithms | rating 1500
+89 / 477 problems
+18.7% prevalence"	constructive algorithms | 1500	1450	1550	33.5	34.5
+#ADD8C8	1500	33	"data structures | rating 1500
+63 / 477 problems
+13.2% prevalence"	data structures | 1500	1450	1550	32.5	33.5
+#C8E5D6	1500	28	"dfs and similar | rating 1500
+44 / 477 problems
+9.2% prevalence"	dfs and similar | 1500	1450	1550	27.5	28.5
+#EBF4E9	1500	18	"divide and conquer | rating 1500
+7 / 477 problems
+1.5% prevalence"	divide and conquer | 1500	1450	1550	17.5	18.5
+#7BC3AF	1500	35	"dp | rating 1500
+94 / 477 problems
+19.7% prevalence"	dp | 1500	1450	1550	34.5	35.5
+#E0EFE3	1500	21	"dsu | rating 1500
+19 / 477 problems
+4.0% prevalence"	dsu | 1500	1450	1550	20.5	21.5
+#F0F6EC	1500	4	"expression parsing | rating 1500
+2 / 477 problems
+0.4% prevalence"	expression parsing | 1500	1450	1550	3.5	4.5
+#F2F7ED	1500	10	"fft | rating 1500
+0 / 477 problems
+0.0% prevalence"	fft | 1500	1450	1550	9.5	10.5
+#F2F7ED	1500	12	"flows | rating 1500
+0 / 477 problems
+0.0% prevalence"	flows | 1500	1450	1550	11.5	12.5
+#EAF4E9	1500	17	"games | rating 1500
+8 / 477 problems
+1.7% prevalence"	games | 1500	1450	1550	16.5	17.5
+#E8F3E8	1500	20	"geometry | rating 1500
+10 / 477 problems
+2.1% prevalence"	geometry | 1500	1450	1550	19.5	20.5
+#F2F7ED	1500	9	"graph matchings | rating 1500
+0 / 477 problems
+0.0% prevalence"	graph matchings | 1500	1450	1550	8.5	9.5
+#D2E9DC	1500	29	"graphs | rating 1500
+33 / 477 problems
+6.9% prevalence"	graphs | 1500	1450	1550	28.5	29.5
+#1A6F7E	1500	38	"greedy | rating 1500
+185 / 477 problems
+38.8% prevalence"	greedy | 1500	1450	1550	37.5	38.5
+#ECF4EA	1500	13	"hashing | rating 1500
+6 / 477 problems
+1.3% prevalence"	hashing | 1500	1450	1550	12.5	13.5
+#228186	1500	36	"implementation | rating 1500
+166 / 477 problems
+34.8% prevalence"	implementation | 1500	1450	1550	35.5	36.5
+#EFF6EB	1500	16	"interactive | rating 1500
+3 / 477 problems
+0.6% prevalence"	interactive | 1500	1450	1550	15.5	16.5
+#27918D	1500	37	"math | rating 1500
+149 / 477 problems
+31.2% prevalence"	math | 1500	1450	1550	36.5	37.5
+#F1F7EC	1500	11	"matrices | rating 1500
+1 / 477 problems
+0.2% prevalence"	matrices | 1500	1450	1550	10.5	11.5
+#F1F7EC	1500	6	"meet-in-the-middle | rating 1500
+1 / 477 problems
+0.2% prevalence"	meet-in-the-middle | 1500	1450	1550	5.5	6.5
+#CAE5D7	1500	26	"number theory | rating 1500
+42 / 477 problems
+8.8% prevalence"	number theory | 1500	1450	1550	25.5	26.5
+#EFF6EB	1500	14	"probabilities | rating 1500
+3 / 477 problems
+0.6% prevalence"	probabilities | 1500	1450	1550	13.5	14.5
+#F2F7ED	1500	2	"schedules | rating 1500
+0 / 477 problems
+0.0% prevalence"	schedules | 1500	1450	1550	1.5	2.5
+#EAF4E9	1500	15	"shortest paths | rating 1500
+8 / 477 problems
+1.7% prevalence"	shortest paths | 1500	1450	1550	14.5	15.5
+#A6D6C4	1500	30	"sortings | rating 1500
+67 / 477 problems
+14.0% prevalence"	sortings | 1500	1450	1550	29.5	30.5
+#F1F7EC	1500	8	"string suffix structures | rating 1500
+1 / 477 problems
+0.2% prevalence"	string suffix structures | 1500	1450	1550	7.5	8.5
+#CAE6D7	1500	24	"strings | rating 1500
+41 / 477 problems
+8.6% prevalence"	strings | 1500	1450	1550	23.5	24.5
+#F0F6EC	1500	7	"ternary search | rating 1500
+2 / 477 problems
+0.4% prevalence"	ternary search | 1500	1450	1550	6.5	7.5
+#DDEEE1	1500	27	"trees | rating 1500
+22 / 477 problems
+4.6% prevalence"	trees | 1500	1450	1550	26.5	27.5
+#D0E8DB	1500	22	"two pointers | rating 1500
+35 / 477 problems
+7.3% prevalence"	two pointers | 1500	1450	1550	21.5	22.5
+#D5EADD	1600	19	"*special | rating 1600
+34 / 534 problems
+6.4% prevalence"	*special | 1600	1550	1650	18.5	19.5
+#F0F6EC	1600	5	"2-sat | rating 1600
+2 / 534 problems
+0.4% prevalence"	2-sat | 1600	1550	1650	4.5	5.5
+#96CEBC	1600	31	"binary search | rating 1600
+87 / 534 problems
+16.3% prevalence"	binary search | 1600	1550	1650	30.5	31.5
+#E1F0E4	1600	23	"bitmasks | rating 1600
+20 / 534 problems
+3.7% prevalence"	bitmasks | 1600	1550	1650	22.5	23.5
+#79C2AE	1600	32	"brute force | rating 1600
+107 / 534 problems
+20.0% prevalence"	brute force | 1600	1550	1650	31.5	32.5
+#F2F7ED	1600	3	"chinese remainder theorem | rating 1600
+0 / 534 problems
+0.0% prevalence"	chinese remainder theorem | 1600	1550	1650	2.5	3.5
+#D7EBDE	1600	25	"combinatorics | rating 1600
+31 / 534 problems
+5.8% prevalence"	combinatorics | 1600	1550	1650	24.5	25.5
+#F2F7ED	1600	1	"communication | rating 1600
+0 / 534 problems
+0.0% prevalence"	communication | 1600	1550	1650	0.5	1.5
+#87C8B5	1600	34	"constructive algorithms | rating 1600
+97 / 534 problems
+18.2% prevalence"	constructive algorithms | 1600	1550	1650	33.5	34.5
+#A2D4C2	1600	33	"data structures | rating 1600
+78 / 534 problems
+14.6% prevalence"	data structures | 1600	1550	1650	32.5	33.5
+#CDE7D9	1600	28	"dfs and similar | rating 1600
+43 / 534 problems
+8.1% prevalence"	dfs and similar | 1600	1550	1650	27.5	28.5
+#EDF5EA	1600	18	"divide and conquer | rating 1600
+6 / 534 problems
+1.1% prevalence"	divide and conquer | 1600	1550	1650	17.5	18.5
+#86C7B4	1600	35	"dp | rating 1600
+98 / 534 problems
+18.4% prevalence"	dp | 1600	1550	1650	34.5	35.5
+#E7F2E7	1600	21	"dsu | rating 1600
+13 / 534 problems
+2.4% prevalence"	dsu | 1600	1550	1650	20.5	21.5
+#EFF6EB	1600	4	"expression parsing | rating 1600
+4 / 534 problems
+0.7% prevalence"	expression parsing | 1600	1550	1650	3.5	4.5
+#F2F7ED	1600	10	"fft | rating 1600
+0 / 534 problems
+0.0% prevalence"	fft | 1600	1550	1650	9.5	10.5
+#F1F7ED	1600	12	"flows | rating 1600
+1 / 534 problems
+0.2% prevalence"	flows | 1600	1550	1650	11.5	12.5
+#ECF4EA	1600	17	"games | rating 1600
+7 / 534 problems
+1.3% prevalence"	games | 1600	1550	1650	16.5	17.5
+#E4F1E5	1600	20	"geometry | rating 1600
+16 / 534 problems
+3.0% prevalence"	geometry | 1600	1550	1650	19.5	20.5
+#F1F7ED	1600	9	"graph matchings | rating 1600
+1 / 534 problems
+0.2% prevalence"	graph matchings | 1600	1550	1650	8.5	9.5
+#CCE7D8	1600	29	"graphs | rating 1600
+44 / 534 problems
+8.2% prevalence"	graphs | 1600	1550	1650	28.5	29.5
+#1D7681	1600	38	"greedy | rating 1600
+199 / 534 problems
+37.3% prevalence"	greedy | 1600	1550	1650	37.5	38.5
+#EBF4E9	1600	13	"hashing | rating 1600
+8 / 534 problems
+1.5% prevalence"	hashing | 1600	1550	1650	12.5	13.5
+#29978F	1600	36	"implementation | rating 1600
+160 / 534 problems
+30.0% prevalence"	implementation | 1600	1550	1650	35.5	36.5
+#EAF4E9	1600	16	"interactive | rating 1600
+9 / 534 problems
+1.7% prevalence"	interactive | 1600	1550	1650	15.5	16.5
+#2C9890	1600	37	"math | rating 1600
+159 / 534 problems
+29.8% prevalence"	math | 1600	1550	1650	36.5	37.5
+#EFF6EC	1600	11	"matrices | rating 1600
+3 / 534 problems
+0.6% prevalence"	matrices | 1600	1550	1650	10.5	11.5
+#F2F7ED	1600	6	"meet-in-the-middle | rating 1600
+0 / 534 problems
+0.0% prevalence"	meet-in-the-middle | 1600	1550	1650	5.5	6.5
+#CBE6D8	1600	26	"number theory | rating 1600
+45 / 534 problems
+8.4% prevalence"	number theory | 1600	1550	1650	25.5	26.5
+#EEF5EB	1600	14	"probabilities | rating 1600
+5 / 534 problems
+0.9% prevalence"	probabilities | 1600	1550	1650	13.5	14.5
+#F1F7ED	1600	2	"schedules | rating 1600
+1 / 534 problems
+0.2% prevalence"	schedules | 1600	1550	1650	1.5	2.5
+#E9F3E8	1600	15	"shortest paths | rating 1600
+11 / 534 problems
+2.1% prevalence"	shortest paths | 1600	1550	1650	14.5	15.5
+#BEE0D1	1600	30	"sortings | rating 1600
+58 / 534 problems
+10.9% prevalence"	sortings | 1600	1550	1650	29.5	30.5
+#F1F7ED	1600	8	"string suffix structures | rating 1600
+1 / 534 problems
+0.2% prevalence"	string suffix structures | 1600	1550	1650	7.5	8.5
+#D3EADC	1600	24	"strings | rating 1600
+36 / 534 problems
+6.7% prevalence"	strings | 1600	1550	1650	23.5	24.5
+#F0F6EC	1600	7	"ternary search | rating 1600
+2 / 534 problems
+0.4% prevalence"	ternary search | 1600	1550	1650	6.5	7.5
+#D9ECDF	1600	27	"trees | rating 1600
+29 / 534 problems
+5.4% prevalence"	trees | 1600	1550	1650	26.5	27.5
+#C7E4D6	1600	22	"two pointers | rating 1600
+50 / 534 problems
+9.4% prevalence"	two pointers | 1600	1550	1650	21.5	22.5
+#DCEEE1	1700	19	"*special | rating 1700
+25 / 530 problems
+4.7% prevalence"	*special | 1700	1650	1750	18.5	19.5
+#F1F7ED	1700	5	"2-sat | rating 1700
+1 / 530 problems
+0.2% prevalence"	2-sat | 1700	1650	1750	4.5	5.5
+#98CFBD	1700	31	"binary search | rating 1700
+85 / 530 problems
+16.0% prevalence"	binary search | 1700	1650	1750	30.5	31.5
+#D2E9DB	1700	23	"bitmasks | rating 1700
+37 / 530 problems
+7.0% prevalence"	bitmasks | 1700	1650	1750	22.5	23.5
+#75C0AC	1700	32	"brute force | rating 1700
+109 / 530 problems
+20.6% prevalence"	brute force | 1700	1650	1750	31.5	32.5
+#F1F7ED	1700	3	"chinese remainder theorem | rating 1700
+1 / 530 problems
+0.2% prevalence"	chinese remainder theorem | 1700	1650	1750	2.5	3.5
+#D3E9DC	1700	25	"combinatorics | rating 1700
+36 / 530 problems
+6.8% prevalence"	combinatorics | 1700	1650	1750	24.5	25.5
+#F2F7ED	1700	1	"communication | rating 1700
+0 / 530 problems
+0.0% prevalence"	communication | 1700	1650	1750	0.5	1.5
+#67B6A6	1700	34	"constructive algorithms | rating 1700
+120 / 530 problems
+22.6% prevalence"	constructive algorithms | 1700	1650	1750	33.5	34.5
+#86C8B4	1700	33	"data structures | rating 1700
+97 / 530 problems
+18.3% prevalence"	data structures | 1700	1650	1750	32.5	33.5
+#AFDAC9	1700	28	"dfs and similar | rating 1700
+68 / 530 problems
+12.8% prevalence"	dfs and similar | 1700	1650	1750	27.5	28.5
+#EBF4E9	1700	18	"divide and conquer | rating 1700
+8 / 530 problems
+1.5% prevalence"	divide and conquer | 1700	1650	1750	17.5	18.5
+#65B6A5	1700	35	"dp | rating 1700
+121 / 530 problems
+22.8% prevalence"	dp | 1700	1650	1750	34.5	35.5
+#E2F0E4	1700	21	"dsu | rating 1700
+19 / 530 problems
+3.6% prevalence"	dsu | 1700	1650	1750	20.5	21.5
+#EFF5EB	1700	4	"expression parsing | rating 1700
+4 / 530 problems
+0.8% prevalence"	expression parsing | 1700	1650	1750	3.5	4.5
+#F1F7ED	1700	10	"fft | rating 1700
+1 / 530 problems
+0.2% prevalence"	fft | 1700	1650	1750	9.5	10.5
+#F1F7ED	1700	12	"flows | rating 1700
+1 / 530 problems
+0.2% prevalence"	flows | 1700	1650	1750	11.5	12.5
+#E3F1E5	1700	17	"games | rating 1700
+17 / 530 problems
+3.2% prevalence"	games | 1700	1650	1750	16.5	17.5
+#E0EFE3	1700	20	"geometry | rating 1700
+21 / 530 problems
+4.0% prevalence"	geometry | 1700	1650	1750	19.5	20.5
+#F0F6EC	1700	9	"graph matchings | rating 1700
+2 / 530 problems
+0.4% prevalence"	graph matchings | 1700	1650	1750	8.5	9.5
+#B1DACA	1700	29	"graphs | rating 1700
+67 / 530 problems
+12.6% prevalence"	graphs | 1700	1650	1750	28.5	29.5
+#1F7B83	1700	38	"greedy | rating 1700
+192 / 530 problems
+36.2% prevalence"	greedy | 1700	1650	1750	37.5	38.5
+#E8F2E7	1700	13	"hashing | rating 1700
+12 / 530 problems
+2.3% prevalence"	hashing | 1700	1650	1750	12.5	13.5
+#2F9991	1700	36	"implementation | rating 1700
+156 / 530 problems
+29.4% prevalence"	implementation | 1700	1650	1750	35.5	36.5
+#E7F2E7	1700	16	"interactive | rating 1700
+13 / 530 problems
+2.5% prevalence"	interactive | 1700	1650	1750	15.5	16.5
+#228286	1700	37	"math | rating 1700
+183 / 530 problems
+34.5% prevalence"	math | 1700	1650	1750	36.5	37.5
+#F0F6EC	1700	11	"matrices | rating 1700
+2 / 530 problems
+0.4% prevalence"	matrices | 1700	1650	1750	10.5	11.5
+#EFF6EC	1700	6	"meet-in-the-middle | rating 1700
+3 / 530 problems
+0.6% prevalence"	meet-in-the-middle | 1700	1650	1750	5.5	6.5
+#CAE6D7	1700	26	"number theory | rating 1700
+46 / 530 problems
+8.7% prevalence"	number theory | 1700	1650	1750	25.5	26.5
+#EEF5EB	1700	14	"probabilities | rating 1700
+5 / 530 problems
+0.9% prevalence"	probabilities | 1700	1650	1750	13.5	14.5
+#F1F7ED	1700	2	"schedules | rating 1700
+1 / 530 problems
+0.2% prevalence"	schedules | 1700	1650	1750	1.5	2.5
+#DFEFE3	1700	15	"shortest paths | rating 1700
+22 / 530 problems
+4.2% prevalence"	shortest paths | 1700	1650	1750	14.5	15.5
+#AFDAC9	1700	30	"sortings | rating 1700
+68 / 530 problems
+12.8% prevalence"	sortings | 1700	1650	1750	29.5	30.5
+#F0F6EC	1700	8	"string suffix structures | rating 1700
+2 / 530 problems
+0.4% prevalence"	string suffix structures | 1700	1650	1750	7.5	8.5
+#D1E9DB	1700	24	"strings | rating 1700
+38 / 530 problems
+7.2% prevalence"	strings | 1700	1650	1750	23.5	24.5
+#EFF5EB	1700	7	"ternary search | rating 1700
+4 / 530 problems
+0.8% prevalence"	ternary search | 1700	1650	1750	6.5	7.5
+#D7EBDE	1700	27	"trees | rating 1700
+31 / 530 problems
+5.8% prevalence"	trees | 1700	1650	1750	26.5	27.5
+#CDE7D9	1700	22	"two pointers | rating 1700
+43 / 530 problems
+8.1% prevalence"	two pointers | 1700	1650	1750	21.5	22.5
+#D1E9DB	1800	19	"*special | rating 1800
+36 / 500 problems
+7.2% prevalence"	*special | 1800	1750	1850	18.5	19.5
+#F2F7ED	1800	5	"2-sat | rating 1800
+0 / 500 problems
+0.0% prevalence"	2-sat | 1800	1750	1850	4.5	5.5
+#A2D4C2	1800	31	"binary search | rating 1800
+73 / 500 problems
+14.6% prevalence"	binary search | 1800	1750	1850	30.5	31.5
+#D6EBDD	1800	23	"bitmasks | rating 1800
+31 / 500 problems
+6.2% prevalence"	bitmasks | 1800	1750	1850	22.5	23.5
+#82C6B2	1800	32	"brute force | rating 1800
+94 / 500 problems
+18.8% prevalence"	brute force | 1800	1750	1850	31.5	32.5
+#F1F7EC	1800	3	"chinese remainder theorem | rating 1800
+1 / 500 problems
+0.2% prevalence"	chinese remainder theorem | 1800	1750	1850	2.5	3.5
+#D5EADD	1800	25	"combinatorics | rating 1800
+32 / 500 problems
+6.4% prevalence"	combinatorics | 1800	1750	1850	24.5	25.5
+#F2F7ED	1800	1	"communication | rating 1800
+0 / 500 problems
+0.0% prevalence"	communication | 1800	1750	1850	0.5	1.5
+#72BEAB	1800	34	"constructive algorithms | rating 1800
+105 / 500 problems
+21.0% prevalence"	constructive algorithms | 1800	1750	1850	33.5	34.5
+#9CD1BF	1800	33	"data structures | rating 1800
+77 / 500 problems
+15.4% prevalence"	data structures | 1800	1750	1850	32.5	33.5
+#C3E2D3	1800	28	"dfs and similar | rating 1800
+51 / 500 problems
+10.2% prevalence"	dfs and similar | 1800	1750	1850	27.5	28.5
+#E4F1E5	1800	18	"divide and conquer | rating 1800
+15 / 500 problems
+3.0% prevalence"	divide and conquer | 1800	1750	1850	17.5	18.5
+#49A599	1800	35	"dp | rating 1800
+133 / 500 problems
+26.6% prevalence"	dp | 1800	1750	1850	34.5	35.5
+#E2F0E4	1800	21	"dsu | rating 1800
+17 / 500 problems
+3.4% prevalence"	dsu | 1800	1750	1850	20.5	21.5
+#EDF5EA	1800	4	"expression parsing | rating 1800
+5 / 500 problems
+1.0% prevalence"	expression parsing | 1800	1750	1850	3.5	4.5
+#F2F7ED	1800	10	"fft | rating 1800
+0 / 500 problems
+0.0% prevalence"	fft | 1800	1750	1850	9.5	10.5
+#EDF5EA	1800	12	"flows | rating 1800
+6 / 500 problems
+1.2% prevalence"	flows | 1800	1750	1850	11.5	12.5
+#EBF4E9	1800	17	"games | rating 1800
+8 / 500 problems
+1.6% prevalence"	games | 1800	1750	1850	16.5	17.5
+#E5F1E6	1800	20	"geometry | rating 1800
+14 / 500 problems
+2.8% prevalence"	geometry | 1800	1750	1850	19.5	20.5
+#EDF5EA	1800	9	"graph matchings | rating 1800
+5 / 500 problems
+1.0% prevalence"	graph matchings | 1800	1750	1850	8.5	9.5
+#BBDFCF	1800	29	"graphs | rating 1800
+56 / 500 problems
+11.2% prevalence"	graphs | 1800	1750	1850	28.5	29.5
+#1A707F	1800	38	"greedy | rating 1800
+193 / 500 problems
+38.6% prevalence"	greedy | 1800	1750	1850	37.5	38.5
+#E6F2E6	1800	13	"hashing | rating 1800
+13 / 500 problems
+2.6% prevalence"	hashing | 1800	1750	1850	12.5	13.5
+#51AA9D	1800	36	"implementation | rating 1800
+128 / 500 problems
+25.6% prevalence"	implementation | 1800	1750	1850	35.5	36.5
+#E6F2E6	1800	16	"interactive | rating 1800
+13 / 500 problems
+2.6% prevalence"	interactive | 1800	1750	1850	15.5	16.5
+#41A196	1800	37	"math | rating 1800
+138 / 500 problems
+27.6% prevalence"	math | 1800	1750	1850	36.5	37.5
+#F0F6EC	1800	11	"matrices | rating 1800
+2 / 500 problems
+0.4% prevalence"	matrices | 1800	1750	1850	10.5	11.5
+#F0F6EC	1800	6	"meet-in-the-middle | rating 1800
+2 / 500 problems
+0.4% prevalence"	meet-in-the-middle | 1800	1750	1850	5.5	6.5
+#C7E4D5	1800	26	"number theory | rating 1800
+47 / 500 problems
+9.4% prevalence"	number theory | 1800	1750	1850	25.5	26.5
+#E6F2E6	1800	14	"probabilities | rating 1800
+13 / 500 problems
+2.6% prevalence"	probabilities | 1800	1750	1850	13.5	14.5
+#F1F7EC	1800	2	"schedules | rating 1800
+1 / 500 problems
+0.2% prevalence"	schedules | 1800	1750	1850	1.5	2.5
+#E3F1E5	1800	15	"shortest paths | rating 1800
+16 / 500 problems
+3.2% prevalence"	shortest paths | 1800	1750	1850	14.5	15.5
+#A2D4C2	1800	30	"sortings | rating 1800
+73 / 500 problems
+14.6% prevalence"	sortings | 1800	1750	1850	29.5	30.5
+#F0F6EC	1800	8	"string suffix structures | rating 1800
+2 / 500 problems
+0.4% prevalence"	string suffix structures | 1800	1750	1850	7.5	8.5
+#D1E9DB	1800	24	"strings | rating 1800
+36 / 500 problems
+7.2% prevalence"	strings | 1800	1750	1850	23.5	24.5
+#EDF5EA	1800	7	"ternary search | rating 1800
+5 / 500 problems
+1.0% prevalence"	ternary search | 1800	1750	1850	6.5	7.5
+#CAE6D7	1800	27	"trees | rating 1800
+43 / 500 problems
+8.6% prevalence"	trees | 1800	1750	1850	26.5	27.5
+#C8E5D6	1800	22	"two pointers | rating 1800
+46 / 500 problems
+9.2% prevalence"	two pointers | 1800	1750	1850	21.5	22.5
+#DEEEE2	1900	19	"*special | rating 1900
+24 / 544 problems
+4.4% prevalence"	*special | 1900	1850	1950	18.5	19.5
+#EFF6EB	1900	5	"2-sat | rating 1900
+4 / 544 problems
+0.7% prevalence"	2-sat | 1900	1850	1950	4.5	5.5
+#7AC2AF	1900	31	"binary search | rating 1900
+108 / 544 problems
+19.9% prevalence"	binary search | 1900	1850	1950	30.5	31.5
+#C9E5D7	1900	23	"bitmasks | rating 1900
+48 / 544 problems
+8.8% prevalence"	bitmasks | 1900	1850	1950	22.5	23.5
+#84C7B3	1900	32	"brute force | rating 1900
+101 / 544 problems
+18.6% prevalence"	brute force | 1900	1850	1950	31.5	32.5
+#F1F7ED	1900	3	"chinese remainder theorem | rating 1900
+1 / 544 problems
+0.2% prevalence"	chinese remainder theorem | 1900	1850	1950	2.5	3.5
+#CBE6D8	1900	25	"combinatorics | rating 1900
+46 / 544 problems
+8.5% prevalence"	combinatorics | 1900	1850	1950	24.5	25.5
+#F2F7ED	1900	1	"communication | rating 1900
+0 / 544 problems
+0.0% prevalence"	communication | 1900	1850	1950	0.5	1.5
+#75BFAC	1900	34	"constructive algorithms | rating 1900
+112 / 544 problems
+20.6% prevalence"	constructive algorithms | 1900	1850	1950	33.5	34.5
+#4CA79A	1900	33	"data structures | rating 1900
+143 / 544 problems
+26.3% prevalence"	data structures | 1900	1850	1950	32.5	33.5
+#98CFBD	1900	28	"dfs and similar | rating 1900
+87 / 544 problems
+16.0% prevalence"	dfs and similar | 1900	1850	1950	27.5	28.5
+#E5F1E6	1900	18	"divide and conquer | rating 1900
+16 / 544 problems
+2.9% prevalence"	divide and conquer | 1900	1850	1950	17.5	18.5
+#28938D	1900	35	"dp | rating 1900
+168 / 544 problems
+30.9% prevalence"	dp | 1900	1850	1950	34.5	35.5
+#D4EADD	1900	21	"dsu | rating 1900
+35 / 544 problems
+6.4% prevalence"	dsu | 1900	1850	1950	20.5	21.5
+#F1F7ED	1900	4	"expression parsing | rating 1900
+1 / 544 problems
+0.2% prevalence"	expression parsing | 1900	1850	1950	3.5	4.5
+#F0F6EC	1900	10	"fft | rating 1900
+2 / 544 problems
+0.4% prevalence"	fft | 1900	1850	1950	9.5	10.5
+#EDF5EA	1900	12	"flows | rating 1900
+6 / 544 problems
+1.1% prevalence"	flows | 1900	1850	1950	11.5	12.5
+#E5F1E6	1900	17	"games | rating 1900
+16 / 544 problems
+2.9% prevalence"	games | 1900	1850	1950	16.5	17.5
+#E5F2E6	1900	20	"geometry | rating 1900
+15 / 544 problems
+2.8% prevalence"	geometry | 1900	1850	1950	19.5	20.5
+#EFF6EC	1900	9	"graph matchings | rating 1900
+3 / 544 problems
+0.6% prevalence"	graph matchings | 1900	1850	1950	8.5	9.5
+#A2D4C2	1900	29	"graphs | rating 1900
+80 / 544 problems
+14.7% prevalence"	graphs | 1900	1850	1950	28.5	29.5
+#207D84	1900	38	"greedy | rating 1900
+194 / 544 problems
+35.7% prevalence"	greedy | 1900	1850	1950	37.5	38.5
+#E5F1E6	1900	13	"hashing | rating 1900
+16 / 544 problems
+2.9% prevalence"	hashing | 1900	1850	1950	12.5	13.5
+#70BCAA	1900	36	"implementation | rating 1900
+116 / 544 problems
+21.3% prevalence"	implementation | 1900	1850	1950	35.5	36.5
+#E5F1E6	1900	16	"interactive | rating 1900
+16 / 544 problems
+2.9% prevalence"	interactive | 1900	1850	1950	15.5	16.5
+#43A297	1900	37	"math | rating 1900
+149 / 544 problems
+27.4% prevalence"	math | 1900	1850	1950	36.5	37.5
+#EEF5EB	1900	11	"matrices | rating 1900
+5 / 544 problems
+0.9% prevalence"	matrices | 1900	1850	1950	10.5	11.5
+#EEF5EB	1900	6	"meet-in-the-middle | rating 1900
+5 / 544 problems
+0.9% prevalence"	meet-in-the-middle | 1900	1850	1950	5.5	6.5
+#CBE6D8	1900	26	"number theory | rating 1900
+46 / 544 problems
+8.5% prevalence"	number theory | 1900	1850	1950	25.5	26.5
+#E8F3E7	1900	14	"probabilities | rating 1900
+12 / 544 problems
+2.2% prevalence"	probabilities | 1900	1850	1950	13.5	14.5
+#F2F7ED	1900	2	"schedules | rating 1900
+0 / 544 problems
+0.0% prevalence"	schedules | 1900	1850	1950	1.5	2.5
+#DBEDE1	1900	15	"shortest paths | rating 1900
+27 / 544 problems
+5.0% prevalence"	shortest paths | 1900	1850	1950	14.5	15.5
+#A6D5C4	1900	30	"sortings | rating 1900
+77 / 544 problems
+14.2% prevalence"	sortings | 1900	1850	1950	29.5	30.5
+#EFF6EB	1900	8	"string suffix structures | rating 1900
+4 / 544 problems
+0.7% prevalence"	string suffix structures | 1900	1850	1950	7.5	8.5
+#D2E9DB	1900	24	"strings | rating 1900
+38 / 544 problems
+7.0% prevalence"	strings | 1900	1850	1950	23.5	24.5
+#ECF4EA	1900	7	"ternary search | rating 1900
+7 / 544 problems
+1.3% prevalence"	ternary search | 1900	1850	1950	6.5	7.5
+#B7DDCD	1900	27	"trees | rating 1900
+64 / 544 problems
+11.8% prevalence"	trees | 1900	1850	1950	26.5	27.5
+#C7E4D6	1900	22	"two pointers | rating 1900
+51 / 544 problems
+9.4% prevalence"	two pointers | 1900	1850	1950	21.5	22.5
+#D7EBDE	2000	19	"*special | rating 2000
+29 / 501 problems
+5.8% prevalence"	*special | 2000	1950	2050	18.5	19.5
+#EEF5EB	2000	5	"2-sat | rating 2000
+4 / 501 problems
+0.8% prevalence"	2-sat | 2000	1950	2050	4.5	5.5
+#94CDBB	2000	31	"binary search | rating 2000
+83 / 501 problems
+16.6% prevalence"	binary search | 2000	1950	2050	30.5	31.5
+#C9E5D7	2000	23	"bitmasks | rating 2000
+45 / 501 problems
+9.0% prevalence"	bitmasks | 2000	1950	2050	22.5	23.5
+#84C7B3	2000	32	"brute force | rating 2000
+93 / 501 problems
+18.6% prevalence"	brute force | 2000	1950	2050	31.5	32.5
+#F0F6EC	2000	3	"chinese remainder theorem | rating 2000
+2 / 501 problems
+0.4% prevalence"	chinese remainder theorem | 2000	1950	2050	2.5	3.5
+#CBE6D8	2000	25	"combinatorics | rating 2000
+42 / 501 problems
+8.4% prevalence"	combinatorics | 2000	1950	2050	24.5	25.5
+#F0F6EC	2000	1	"communication | rating 2000
+2 / 501 problems
+0.4% prevalence"	communication | 2000	1950	2050	0.5	1.5
+#7CC3B0	2000	34	"constructive algorithms | rating 2000
+98 / 501 problems
+19.6% prevalence"	constructive algorithms | 2000	1950	2050	33.5	34.5
+#6CB9A8	2000	33	"data structures | rating 2000
+110 / 501 problems
+22.0% prevalence"	data structures | 2000	1950	2050	32.5	33.5
+#92CDBA	2000	28	"dfs and similar | rating 2000
+84 / 501 problems
+16.8% prevalence"	dfs and similar | 2000	1950	2050	27.5	28.5
+#E8F3E7	2000	18	"divide and conquer | rating 2000
+11 / 501 problems
+2.2% prevalence"	divide and conquer | 2000	1950	2050	17.5	18.5
+#27918C	2000	35	"dp | rating 2000
+157 / 501 problems
+31.3% prevalence"	dp | 2000	1950	2050	34.5	35.5
+#D8ECDF	2000	21	"dsu | rating 2000
+28 / 501 problems
+5.6% prevalence"	dsu | 2000	1950	2050	20.5	21.5
+#F0F6EC	2000	4	"expression parsing | rating 2000
+2 / 501 problems
+0.4% prevalence"	expression parsing | 2000	1950	2050	3.5	4.5
+#F0F6EC	2000	10	"fft | rating 2000
+2 / 501 problems
+0.4% prevalence"	fft | 2000	1950	2050	9.5	10.5
+#EDF5EA	2000	12	"flows | rating 2000
+5 / 501 problems
+1.0% prevalence"	flows | 2000	1950	2050	11.5	12.5
+#E7F2E7	2000	17	"games | rating 2000
+12 / 501 problems
+2.4% prevalence"	games | 2000	1950	2050	16.5	17.5
+#E2F0E4	2000	20	"geometry | rating 2000
+18 / 501 problems
+3.6% prevalence"	geometry | 2000	1950	2050	19.5	20.5
+#EFF6EB	2000	9	"graph matchings | rating 2000
+3 / 501 problems
+0.6% prevalence"	graph matchings | 2000	1950	2050	8.5	9.5
+#9ED2C0	2000	29	"graphs | rating 2000
+76 / 501 problems
+15.2% prevalence"	graphs | 2000	1950	2050	28.5	29.5
+#218086	2000	38	"greedy | rating 2000
+175 / 501 problems
+34.9% prevalence"	greedy | 2000	1950	2050	37.5	38.5
+#E6F2E6	2000	13	"hashing | rating 2000
+13 / 501 problems
+2.6% prevalence"	hashing | 2000	1950	2050	12.5	13.5
+#71BDAA	2000	36	"implementation | rating 2000
+106 / 501 problems
+21.2% prevalence"	implementation | 2000	1950	2050	35.5	36.5
+#DBEDE0	2000	16	"interactive | rating 2000
+25 / 501 problems
+5.0% prevalence"	interactive | 2000	1950	2050	15.5	16.5
+#43A297	2000	37	"math | rating 2000
+137 / 501 problems
+27.3% prevalence"	math | 2000	1950	2050	36.5	37.5
+#EDF5EA	2000	11	"matrices | rating 2000
+5 / 501 problems
+1.0% prevalence"	matrices | 2000	1950	2050	10.5	11.5
+#F2F7ED	2000	6	"meet-in-the-middle | rating 2000
+0 / 501 problems
+0.0% prevalence"	meet-in-the-middle | 2000	1950	2050	5.5	6.5
+#D2E9DB	2000	26	"number theory | rating 2000
+35 / 501 problems
+7.0% prevalence"	number theory | 2000	1950	2050	25.5	26.5
+#E7F2E7	2000	14	"probabilities | rating 2000
+12 / 501 problems
+2.4% prevalence"	probabilities | 2000	1950	2050	13.5	14.5
+#F1F7EC	2000	2	"schedules | rating 2000
+1 / 501 problems
+0.2% prevalence"	schedules | 2000	1950	2050	1.5	2.5
+#E2F0E4	2000	15	"shortest paths | rating 2000
+17 / 501 problems
+3.4% prevalence"	shortest paths | 2000	1950	2050	14.5	15.5
+#BBDFCF	2000	30	"sortings | rating 2000
+56 / 501 problems
+11.2% prevalence"	sortings | 2000	1950	2050	29.5	30.5
+#EEF5EB	2000	8	"string suffix structures | rating 2000
+4 / 501 problems
+0.8% prevalence"	string suffix structures | 2000	1950	2050	7.5	8.5
+#D4EADC	2000	24	"strings | rating 2000
+33 / 501 problems
+6.6% prevalence"	strings | 2000	1950	2050	23.5	24.5
+#EBF4E9	2000	7	"ternary search | rating 2000
+8 / 501 problems
+1.6% prevalence"	ternary search | 2000	1950	2050	6.5	7.5
+#BADECF	2000	27	"trees | rating 2000
+57 / 501 problems
+11.4% prevalence"	trees | 2000	1950	2050	26.5	27.5
+#C8E5D6	2000	22	"two pointers | rating 2000
+46 / 501 problems
+9.2% prevalence"	two pointers | 2000	1950	2050	21.5	22.5
+#DFEFE3	2100	19	"*special | rating 2100
+19 / 460 problems
+4.1% prevalence"	*special | 2100	2050	2150	18.5	19.5
+#EFF6EB	2100	5	"2-sat | rating 2100
+3 / 460 problems
+0.7% prevalence"	2-sat | 2100	2050	2150	4.5	5.5
+#92CDBA	2100	31	"binary search | rating 2100
+77 / 460 problems
+16.7% prevalence"	binary search | 2100	2050	2150	30.5	31.5
+#D3EADC	2100	23	"bitmasks | rating 2100
+31 / 460 problems
+6.7% prevalence"	bitmasks | 2100	2050	2150	22.5	23.5
+#92CDBA	2100	32	"brute force | rating 2100
+77 / 460 problems
+16.7% prevalence"	brute force | 2100	2050	2150	31.5	32.5
+#F0F6EC	2100	3	"chinese remainder theorem | rating 2100
+2 / 460 problems
+0.4% prevalence"	chinese remainder theorem | 2100	2050	2150	2.5	3.5
+#B4DCCC	2100	25	"combinatorics | rating 2100
+56 / 460 problems
+12.2% prevalence"	combinatorics | 2100	2050	2150	24.5	25.5
+#F1F7EC	2100	1	"communication | rating 2100
+1 / 460 problems
+0.2% prevalence"	communication | 2100	2050	2150	0.5	1.5
+#88C8B5	2100	34	"constructive algorithms | rating 2100
+83 / 460 problems
+18.0% prevalence"	constructive algorithms | 2100	2050	2150	33.5	34.5
+#2E9990	2100	33	"data structures | rating 2100
+136 / 460 problems
+29.6% prevalence"	data structures | 2100	2050	2150	32.5	33.5
+#85C7B4	2100	28	"dfs and similar | rating 2100
+85 / 460 problems
+18.5% prevalence"	dfs and similar | 2100	2050	2150	27.5	28.5
+#DFEFE3	2100	18	"divide and conquer | rating 2100
+19 / 460 problems
+4.1% prevalence"	divide and conquer | 2100	2050	2150	17.5	18.5
+#1E7782	2100	35	"dp | rating 2100
+170 / 460 problems
+37.0% prevalence"	dp | 2100	2050	2150	34.5	35.5
+#D5EADD	2100	21	"dsu | rating 2100
+29 / 460 problems
+6.3% prevalence"	dsu | 2100	2050	2150	20.5	21.5
+#F0F6EC	2100	4	"expression parsing | rating 2100
+2 / 460 problems
+0.4% prevalence"	expression parsing | 2100	2050	2150	3.5	4.5
+#F2F7ED	2100	10	"fft | rating 2100
+0 / 460 problems
+0.0% prevalence"	fft | 2100	2050	2150	9.5	10.5
+#EDF5EA	2100	12	"flows | rating 2100
+5 / 460 problems
+1.1% prevalence"	flows | 2100	2050	2150	11.5	12.5
+#E3F0E5	2100	17	"games | rating 2100
+15 / 460 problems
+3.3% prevalence"	games | 2100	2050	2150	16.5	17.5
+#E1F0E4	2100	20	"geometry | rating 2100
+17 / 460 problems
+3.7% prevalence"	geometry | 2100	2050	2150	19.5	20.5
+#EEF5EB	2100	9	"graph matchings | rating 2100
+4 / 460 problems
+0.9% prevalence"	graph matchings | 2100	2050	2150	8.5	9.5
+#8AC9B6	2100	29	"graphs | rating 2100
+82 / 460 problems
+17.8% prevalence"	graphs | 2100	2050	2150	28.5	29.5
+#27918D	2100	38	"greedy | rating 2100
+144 / 460 problems
+31.3% prevalence"	greedy | 2100	2050	2150	37.5	38.5
+#E8F3E8	2100	13	"hashing | rating 2100
+10 / 460 problems
+2.2% prevalence"	hashing | 2100	2050	2150	12.5	13.5
+#8CCAB7	2100	36	"implementation | rating 2100
+81 / 460 problems
+17.6% prevalence"	implementation | 2100	2050	2150	35.5	36.5
+#E4F1E5	2100	16	"interactive | rating 2100
+14 / 460 problems
+3.0% prevalence"	interactive | 2100	2050	2150	15.5	16.5
+#3B9E94	2100	37	"math | rating 2100
+130 / 460 problems
+28.3% prevalence"	math | 2100	2050	2150	36.5	37.5
+#E9F3E8	2100	11	"matrices | rating 2100
+9 / 460 problems
+2.0% prevalence"	matrices | 2100	2050	2150	10.5	11.5
+#EEF5EB	2100	6	"meet-in-the-middle | rating 2100
+4 / 460 problems
+0.9% prevalence"	meet-in-the-middle | 2100	2050	2150	5.5	6.5
+#C8E5D6	2100	26	"number theory | rating 2100
+42 / 460 problems
+9.1% prevalence"	number theory | 2100	2050	2150	25.5	26.5
+#E6F2E6	2100	14	"probabilities | rating 2100
+12 / 460 problems
+2.6% prevalence"	probabilities | 2100	2050	2150	13.5	14.5
+#F2F7ED	2100	2	"schedules | rating 2100
+0 / 460 problems
+0.0% prevalence"	schedules | 2100	2050	2150	1.5	2.5
+#DAEDE0	2100	15	"shortest paths | rating 2100
+24 / 460 problems
+5.2% prevalence"	shortest paths | 2100	2050	2150	14.5	15.5
+#A9D7C6	2100	30	"sortings | rating 2100
+63 / 460 problems
+13.7% prevalence"	sortings | 2100	2050	2150	29.5	30.5
+#EEF5EB	2100	8	"string suffix structures | rating 2100
+4 / 460 problems
+0.9% prevalence"	string suffix structures | 2100	2050	2150	7.5	8.5
+#CFE8DA	2100	24	"strings | rating 2100
+35 / 460 problems
+7.6% prevalence"	strings | 2100	2050	2150	23.5	24.5
+#E8F3E8	2100	7	"ternary search | rating 2100
+10 / 460 problems
+2.2% prevalence"	ternary search | 2100	2050	2150	6.5	7.5
+#A7D6C5	2100	27	"trees | rating 2100
+64 / 460 problems
+13.9% prevalence"	trees | 2100	2050	2150	26.5	27.5
+#D3EADC	2100	22	"two pointers | rating 2100
+31 / 460 problems
+6.7% prevalence"	two pointers | 2100	2050	2150	21.5	22.5
+#E4F1E5	2200	19	"*special | rating 2200
+15 / 481 problems
+3.1% prevalence"	*special | 2200	2150	2250	18.5	19.5
+#F0F6EC	2200	5	"2-sat | rating 2200
+2 / 481 problems
+0.4% prevalence"	2-sat | 2200	2150	2250	4.5	5.5
+#92CCBA	2200	31	"binary search | rating 2200
+81 / 481 problems
+16.8% prevalence"	binary search | 2200	2150	2250	30.5	31.5
+#C7E4D6	2200	23	"bitmasks | rating 2200
+45 / 481 problems
+9.4% prevalence"	bitmasks | 2200	2150	2250	22.5	23.5
+#79C2AE	2200	32	"brute force | rating 2200
+96 / 481 problems
+20.0% prevalence"	brute force | 2200	2150	2250	31.5	32.5
+#F0F6EC	2200	3	"chinese remainder theorem | rating 2200
+2 / 481 problems
+0.4% prevalence"	chinese remainder theorem | 2200	2150	2250	2.5	3.5
+#C3E2D3	2200	25	"combinatorics | rating 2200
+49 / 481 problems
+10.2% prevalence"	combinatorics | 2200	2150	2250	24.5	25.5
+#F1F7EC	2200	1	"communication | rating 2200
+1 / 481 problems
+0.2% prevalence"	communication | 2200	2150	2250	0.5	1.5
+#7EC4B0	2200	34	"constructive algorithms | rating 2200
+93 / 481 problems
+19.3% prevalence"	constructive algorithms | 2200	2150	2250	33.5	34.5
+#51AA9D	2200	33	"data structures | rating 2200
+123 / 481 problems
+25.6% prevalence"	data structures | 2200	2150	2250	32.5	33.5
+#7DC4B0	2200	28	"dfs and similar | rating 2200
+94 / 481 problems
+19.5% prevalence"	dfs and similar | 2200	2150	2250	27.5	28.5
+#D6EBDE	2200	18	"divide and conquer | rating 2200
+29 / 481 problems
+6.0% prevalence"	divide and conquer | 2200	2150	2250	17.5	18.5
+#207D84	2200	35	"dp | rating 2200
+172 / 481 problems
+35.8% prevalence"	dp | 2200	2150	2250	34.5	35.5
+#DAEDE0	2200	21	"dsu | rating 2200
+25 / 481 problems
+5.2% prevalence"	dsu | 2200	2150	2250	20.5	21.5
+#F1F7EC	2200	4	"expression parsing | rating 2200
+1 / 481 problems
+0.2% prevalence"	expression parsing | 2200	2150	2250	3.5	4.5
+#EEF5EB	2200	10	"fft | rating 2200
+4 / 481 problems
+0.8% prevalence"	fft | 2200	2150	2250	9.5	10.5
+#EAF4E9	2200	12	"flows | rating 2200
+8 / 481 problems
+1.7% prevalence"	flows | 2200	2150	2250	11.5	12.5
+#E6F2E6	2200	17	"games | rating 2200
+13 / 481 problems
+2.7% prevalence"	games | 2200	2150	2250	16.5	17.5
+#E3F0E5	2200	20	"geometry | rating 2200
+16 / 481 problems
+3.3% prevalence"	geometry | 2200	2150	2250	19.5	20.5
+#E8F3E8	2200	9	"graph matchings | rating 2200
+10 / 481 problems
+2.1% prevalence"	graph matchings | 2200	2150	2250	8.5	9.5
+#92CCBA	2200	29	"graphs | rating 2200
+81 / 481 problems
+16.8% prevalence"	graphs | 2200	2150	2250	28.5	29.5
+#2C9890	2200	38	"greedy | rating 2200
+143 / 481 problems
+29.7% prevalence"	greedy | 2200	2150	2250	37.5	38.5
+#DFEFE3	2200	13	"hashing | rating 2200
+20 / 481 problems
+4.2% prevalence"	hashing | 2200	2150	2250	12.5	13.5
+#7EC4B0	2200	36	"implementation | rating 2200
+93 / 481 problems
+19.3% prevalence"	implementation | 2200	2150	2250	35.5	36.5
+#DDEEE1	2200	16	"interactive | rating 2200
+22 / 481 problems
+4.6% prevalence"	interactive | 2200	2150	2250	15.5	16.5
+#379D93	2200	37	"math | rating 2200
+138 / 481 problems
+28.7% prevalence"	math | 2200	2150	2250	36.5	37.5
+#EDF5EA	2200	11	"matrices | rating 2200
+5 / 481 problems
+1.0% prevalence"	matrices | 2200	2150	2250	10.5	11.5
+#EFF6EB	2200	6	"meet-in-the-middle | rating 2200
+3 / 481 problems
+0.6% prevalence"	meet-in-the-middle | 2200	2150	2250	5.5	6.5
+#C3E2D3	2200	26	"number theory | rating 2200
+49 / 481 problems
+10.2% prevalence"	number theory | 2200	2150	2250	25.5	26.5
+#DEEEE2	2200	14	"probabilities | rating 2200
+21 / 481 problems
+4.4% prevalence"	probabilities | 2200	2150	2250	13.5	14.5
+#F2F7ED	2200	2	"schedules | rating 2200
+0 / 481 problems
+0.0% prevalence"	schedules | 2200	2150	2250	1.5	2.5
+#DEEEE2	2200	15	"shortest paths | rating 2200
+21 / 481 problems
+4.4% prevalence"	shortest paths | 2200	2150	2250	14.5	15.5
+#C0E1D2	2200	30	"sortings | rating 2200
+51 / 481 problems
+10.6% prevalence"	sortings | 2200	2150	2250	29.5	30.5
+#E9F3E8	2200	8	"string suffix structures | rating 2200
+9 / 481 problems
+1.9% prevalence"	string suffix structures | 2200	2150	2250	7.5	8.5
+#D3EADC	2200	24	"strings | rating 2200
+32 / 481 problems
+6.7% prevalence"	strings | 2200	2150	2250	23.5	24.5
+#EBF4E9	2200	7	"ternary search | rating 2200
+7 / 481 problems
+1.5% prevalence"	ternary search | 2200	2150	2250	6.5	7.5
+#9DD1BF	2200	27	"trees | rating 2200
+74 / 481 problems
+15.4% prevalence"	trees | 2200	2150	2250	26.5	27.5
+#D7EBDE	2200	22	"two pointers | rating 2200
+28 / 481 problems
+5.8% prevalence"	two pointers | 2200	2150	2250	21.5	22.5
+#E0EFE3	2300	19	"*special | rating 2300
+17 / 424 problems
+4.0% prevalence"	*special | 2300	2250	2350	18.5	19.5
+#F1F7EC	2300	5	"2-sat | rating 2300
+1 / 424 problems
+0.2% prevalence"	2-sat | 2300	2250	2350	4.5	5.5
+#A7D6C5	2300	31	"binary search | rating 2300
+59 / 424 problems
+13.9% prevalence"	binary search | 2300	2250	2350	30.5	31.5
+#C3E3D3	2300	23	"bitmasks | rating 2300
+43 / 424 problems
+10.1% prevalence"	bitmasks | 2300	2250	2350	22.5	23.5
+#7CC3B0	2300	32	"brute force | rating 2300
+83 / 424 problems
+19.6% prevalence"	brute force | 2300	2250	2350	31.5	32.5
+#F0F6EC	2300	3	"chinese remainder theorem | rating 2300
+2 / 424 problems
+0.5% prevalence"	chinese remainder theorem | 2300	2250	2350	2.5	3.5
+#9FD2C0	2300	25	"combinatorics | rating 2300
+64 / 424 problems
+15.1% prevalence"	combinatorics | 2300	2250	2350	24.5	25.5
+#F2F7ED	2300	1	"communication | rating 2300
+0 / 424 problems
+0.0% prevalence"	communication | 2300	2250	2350	0.5	1.5
+#9DD1C0	2300	34	"constructive algorithms | rating 2300
+65 / 424 problems
+15.3% prevalence"	constructive algorithms | 2300	2250	2350	33.5	34.5
+#27908C	2300	33	"data structures | rating 2300
+134 / 424 problems
+31.6% prevalence"	data structures | 2300	2250	2350	32.5	33.5
+#8BCAB7	2300	28	"dfs and similar | rating 2300
+75 / 424 problems
+17.7% prevalence"	dfs and similar | 2300	2250	2350	27.5	28.5
+#DDEEE2	2300	18	"divide and conquer | rating 2300
+19 / 424 problems
+4.5% prevalence"	divide and conquer | 2300	2250	2350	17.5	18.5
+#1D7581	2300	35	"dp | rating 2300
+159 / 424 problems
+37.5% prevalence"	dp | 2300	2250	2350	34.5	35.5
+#CDE7D9	2300	21	"dsu | rating 2300
+34 / 424 problems
+8.0% prevalence"	dsu | 2300	2250	2350	20.5	21.5
+#F0F6EC	2300	4	"expression parsing | rating 2300
+2 / 424 problems
+0.5% prevalence"	expression parsing | 2300	2250	2350	3.5	4.5
+#EDF5EA	2300	10	"fft | rating 2300
+5 / 424 problems
+1.2% prevalence"	fft | 2300	2250	2350	9.5	10.5
+#E5F1E6	2300	12	"flows | rating 2300
+12 / 424 problems
+2.8% prevalence"	flows | 2300	2250	2350	11.5	12.5
+#E2F0E4	2300	17	"games | rating 2300
+15 / 424 problems
+3.5% prevalence"	games | 2300	2250	2350	16.5	17.5
+#E1EFE4	2300	20	"geometry | rating 2300
+16 / 424 problems
+3.8% prevalence"	geometry | 2300	2250	2350	19.5	20.5
+#EEF5EB	2300	9	"graph matchings | rating 2300
+4 / 424 problems
+0.9% prevalence"	graph matchings | 2300	2250	2350	8.5	9.5
+#7BC3AF	2300	29	"graphs | rating 2300
+84 / 424 problems
+19.8% prevalence"	graphs | 2300	2250	2350	28.5	29.5
+#50A99C	2300	38	"greedy | rating 2300
+109 / 424 problems
+25.7% prevalence"	greedy | 2300	2250	2350	37.5	38.5
+#E1EFE4	2300	13	"hashing | rating 2300
+16 / 424 problems
+3.8% prevalence"	hashing | 2300	2250	2350	12.5	13.5
+#8DCAB8	2300	36	"implementation | rating 2300
+74 / 424 problems
+17.5% prevalence"	implementation | 2300	2250	2350	35.5	36.5
+#E8F3E8	2300	16	"interactive | rating 2300
+9 / 424 problems
+2.1% prevalence"	interactive | 2300	2250	2350	15.5	16.5
+#319A91	2300	37	"math | rating 2300
+124 / 424 problems
+29.2% prevalence"	math | 2300	2250	2350	36.5	37.5
+#E8F3E8	2300	11	"matrices | rating 2300
+9 / 424 problems
+2.1% prevalence"	matrices | 2300	2250	2350	10.5	11.5
+#EFF6EB	2300	6	"meet-in-the-middle | rating 2300
+3 / 424 problems
+0.7% prevalence"	meet-in-the-middle | 2300	2250	2350	5.5	6.5
+#C6E4D5	2300	26	"number theory | rating 2300
+41 / 424 problems
+9.7% prevalence"	number theory | 2300	2250	2350	25.5	26.5
+#D4EADC	2300	14	"probabilities | rating 2300
+28 / 424 problems
+6.6% prevalence"	probabilities | 2300	2250	2350	13.5	14.5
+#F2F7ED	2300	2	"schedules | rating 2300
+0 / 424 problems
+0.0% prevalence"	schedules | 2300	2250	2350	1.5	2.5
+#DAEDE0	2300	15	"shortest paths | rating 2300
+22 / 424 problems
+5.2% prevalence"	shortest paths | 2300	2250	2350	14.5	15.5
+#B7DDCD	2300	30	"sortings | rating 2300
+50 / 424 problems
+11.8% prevalence"	sortings | 2300	2250	2350	29.5	30.5
+#EDF5EA	2300	8	"string suffix structures | rating 2300
+5 / 424 problems
+1.2% prevalence"	string suffix structures | 2300	2250	2350	7.5	8.5
+#D8ECDF	2300	24	"strings | rating 2300
+24 / 424 problems
+5.7% prevalence"	strings | 2300	2250	2350	23.5	24.5
+#EFF6EB	2300	7	"ternary search | rating 2300
+3 / 424 problems
+0.7% prevalence"	ternary search | 2300	2250	2350	6.5	7.5
+#8BCAB7	2300	27	"trees | rating 2300
+75 / 424 problems
+17.7% prevalence"	trees | 2300	2250	2350	26.5	27.5
+#CFE8DA	2300	22	"two pointers | rating 2300
+32 / 424 problems
+7.5% prevalence"	two pointers | 2300	2250	2350	21.5	22.5
+#EAF4E9	2400	19	"*special | rating 2400
+8 / 472 problems
+1.7% prevalence"	*special | 2400	2350	2450	18.5	19.5
+#EEF5EB	2400	5	"2-sat | rating 2400
+4 / 472 problems
+0.8% prevalence"	2-sat | 2400	2350	2450	4.5	5.5
+#96CEBC	2400	31	"binary search | rating 2400
+77 / 472 problems
+16.3% prevalence"	binary search | 2400	2350	2450	30.5	31.5
+#BADECE	2400	23	"bitmasks | rating 2400
+54 / 472 problems
+11.4% prevalence"	bitmasks | 2400	2350	2450	22.5	23.5
+#9AD0BE	2400	32	"brute force | rating 2400
+74 / 472 problems
+15.7% prevalence"	brute force | 2400	2350	2450	31.5	32.5
+#F0F6EC	2400	3	"chinese remainder theorem | rating 2400
+2 / 472 problems
+0.4% prevalence"	chinese remainder theorem | 2400	2350	2450	2.5	3.5
+#B6DDCD	2400	25	"combinatorics | rating 2400
+56 / 472 problems
+11.9% prevalence"	combinatorics | 2400	2350	2450	24.5	25.5
+#F2F7ED	2400	1	"communication | rating 2400
+0 / 472 problems
+0.0% prevalence"	communication | 2400	2350	2450	0.5	1.5
+#7DC4B0	2400	34	"constructive algorithms | rating 2400
+92 / 472 problems
+19.5% prevalence"	constructive algorithms | 2400	2350	2450	33.5	34.5
+#268E8B	2400	33	"data structures | rating 2400
+151 / 472 problems
+32.0% prevalence"	data structures | 2400	2350	2450	32.5	33.5
+#99D0BD	2400	28	"dfs and similar | rating 2400
+75 / 472 problems
+15.9% prevalence"	dfs and similar | 2400	2350	2450	27.5	28.5
+#D5EADD	2400	18	"divide and conquer | rating 2400
+30 / 472 problems
+6.4% prevalence"	divide and conquer | 2400	2350	2450	17.5	18.5
+#238487	2400	35	"dp | rating 2400
+161 / 472 problems
+34.1% prevalence"	dp | 2400	2350	2450	34.5	35.5
+#CCE6D8	2400	21	"dsu | rating 2400
+39 / 472 problems
+8.3% prevalence"	dsu | 2400	2350	2450	20.5	21.5
+#F2F7ED	2400	4	"expression parsing | rating 2400
+0 / 472 problems
+0.0% prevalence"	expression parsing | 2400	2350	2450	3.5	4.5
+#EAF4E9	2400	10	"fft | rating 2400
+8 / 472 problems
+1.7% prevalence"	fft | 2400	2350	2450	9.5	10.5
+#E3F1E5	2400	12	"flows | rating 2400
+15 / 472 problems
+3.2% prevalence"	flows | 2400	2350	2450	11.5	12.5
+#E8F3E8	2400	17	"games | rating 2400
+10 / 472 problems
+2.1% prevalence"	games | 2400	2350	2450	16.5	17.5
+#DEEEE2	2400	20	"geometry | rating 2400
+21 / 472 problems
+4.4% prevalence"	geometry | 2400	2350	2450	19.5	20.5
+#E8F3E8	2400	9	"graph matchings | rating 2400
+10 / 472 problems
+2.1% prevalence"	graph matchings | 2400	2350	2450	8.5	9.5
+#72BEAB	2400	29	"graphs | rating 2400
+99 / 472 problems
+21.0% prevalence"	graphs | 2400	2350	2450	28.5	29.5
+#65B5A5	2400	38	"greedy | rating 2400
+108 / 472 problems
+22.9% prevalence"	greedy | 2400	2350	2450	37.5	38.5
+#D6EBDE	2400	13	"hashing | rating 2400
+29 / 472 problems
+6.1% prevalence"	hashing | 2400	2350	2450	12.5	13.5
+#A2D4C2	2400	36	"implementation | rating 2400
+69 / 472 problems
+14.6% prevalence"	implementation | 2400	2350	2450	35.5	36.5
+#DFEFE2	2400	16	"interactive | rating 2400
+20 / 472 problems
+4.2% prevalence"	interactive | 2400	2350	2450	15.5	16.5
+#3DA095	2400	37	"math | rating 2400
+132 / 472 problems
+28.0% prevalence"	math | 2400	2350	2450	36.5	37.5
+#E2F0E4	2400	11	"matrices | rating 2400
+16 / 472 problems
+3.4% prevalence"	matrices | 2400	2350	2450	10.5	11.5
+#EFF6EB	2400	6	"meet-in-the-middle | rating 2400
+3 / 472 problems
+0.6% prevalence"	meet-in-the-middle | 2400	2350	2450	5.5	6.5
+#BDE0D0	2400	26	"number theory | rating 2400
+52 / 472 problems
+11.0% prevalence"	number theory | 2400	2350	2450	25.5	26.5
+#DDEEE1	2400	14	"probabilities | rating 2400
+22 / 472 problems
+4.7% prevalence"	probabilities | 2400	2350	2450	13.5	14.5
+#F2F7ED	2400	2	"schedules | rating 2400
+0 / 472 problems
+0.0% prevalence"	schedules | 2400	2350	2450	1.5	2.5
+#DAECE0	2400	15	"shortest paths | rating 2400
+25 / 472 problems
+5.3% prevalence"	shortest paths | 2400	2350	2450	14.5	15.5
+#C7E4D6	2400	30	"sortings | rating 2400
+44 / 472 problems
+9.3% prevalence"	sortings | 2400	2350	2450	29.5	30.5
+#E6F2E7	2400	8	"string suffix structures | rating 2400
+12 / 472 problems
+2.5% prevalence"	string suffix structures | 2400	2350	2450	7.5	8.5
+#DDEEE1	2400	24	"strings | rating 2400
+22 / 472 problems
+4.7% prevalence"	strings | 2400	2350	2450	23.5	24.5
+#EEF5EB	2400	7	"ternary search | rating 2400
+4 / 472 problems
+0.8% prevalence"	ternary search | 2400	2350	2450	6.5	7.5
+#9AD0BE	2400	27	"trees | rating 2400
+74 / 472 problems
+15.7% prevalence"	trees | 2400	2350	2450	26.5	27.5
+#D3E9DC	2400	22	"two pointers | rating 2400
+32 / 472 problems
+6.8% prevalence"	two pointers | 2400	2350	2450	21.5	22.5
+#E8F3E8	2500	19	"*special | rating 2500
+9 / 417 problems
+2.2% prevalence"	*special | 2500	2450	2550	18.5	19.5
+#EFF6EB	2500	5	"2-sat | rating 2500
+3 / 417 problems
+0.7% prevalence"	2-sat | 2500	2450	2550	4.5	5.5
+#99D0BE	2500	31	"binary search | rating 2500
+66 / 417 problems
+15.8% prevalence"	binary search | 2500	2450	2550	30.5	31.5
+#BDE0D0	2500	23	"bitmasks | rating 2500
+46 / 417 problems
+11.0% prevalence"	bitmasks | 2500	2450	2550	22.5	23.5
+#8BC9B6	2500	32	"brute force | rating 2500
+74 / 417 problems
+17.7% prevalence"	brute force | 2500	2450	2550	31.5	32.5
+#F2F7ED	2500	3	"chinese remainder theorem | rating 2500
+0 / 417 problems
+0.0% prevalence"	chinese remainder theorem | 2500	2450	2550	2.5	3.5
+#A7D6C5	2500	25	"combinatorics | rating 2500
+58 / 417 problems
+13.9% prevalence"	combinatorics | 2500	2450	2550	24.5	25.5
+#F2F7ED	2500	1	"communication | rating 2500
+0 / 417 problems
+0.0% prevalence"	communication | 2500	2450	2550	0.5	1.5
+#8ECBB8	2500	34	"constructive algorithms | rating 2500
+72 / 417 problems
+17.3% prevalence"	constructive algorithms | 2500	2450	2550	33.5	34.5
+#2F9991	2500	33	"data structures | rating 2500
+123 / 417 problems
+29.5% prevalence"	data structures | 2500	2450	2550	32.5	33.5
+#94CDBB	2500	28	"dfs and similar | rating 2500
+69 / 417 problems
+16.5% prevalence"	dfs and similar | 2500	2450	2550	27.5	28.5
+#CFE8DA	2500	18	"divide and conquer | rating 2500
+32 / 417 problems
+7.7% prevalence"	divide and conquer | 2500	2450	2550	17.5	18.5
+#1A707F	2500	35	"dp | rating 2500
+161 / 417 problems
+38.6% prevalence"	dp | 2500	2450	2550	34.5	35.5
+#CBE6D8	2500	21	"dsu | rating 2500
+35 / 417 problems
+8.4% prevalence"	dsu | 2500	2450	2550	20.5	21.5
+#F1F7EC	2500	4	"expression parsing | rating 2500
+1 / 417 problems
+0.2% prevalence"	expression parsing | 2500	2450	2550	3.5	4.5
+#EAF4E9	2500	10	"fft | rating 2500
+7 / 417 problems
+1.7% prevalence"	fft | 2500	2450	2550	9.5	10.5
+#E5F1E6	2500	12	"flows | rating 2500
+12 / 417 problems
+2.9% prevalence"	flows | 2500	2450	2550	11.5	12.5
+#DFEFE3	2500	17	"games | rating 2500
+17 / 417 problems
+4.1% prevalence"	games | 2500	2450	2550	16.5	17.5
+#D5EBDD	2500	20	"geometry | rating 2500
+26 / 417 problems
+6.2% prevalence"	geometry | 2500	2450	2550	19.5	20.5
+#E6F2E6	2500	9	"graph matchings | rating 2500
+11 / 417 problems
+2.6% prevalence"	graph matchings | 2500	2450	2550	8.5	9.5
+#8CCAB7	2500	29	"graphs | rating 2500
+73 / 417 problems
+17.5% prevalence"	graphs | 2500	2450	2550	28.5	29.5
+#67B7A6	2500	38	"greedy | rating 2500
+94 / 417 problems
+22.5% prevalence"	greedy | 2500	2450	2550	37.5	38.5
+#E3F0E5	2500	13	"hashing | rating 2500
+14 / 417 problems
+3.4% prevalence"	hashing | 2500	2450	2550	12.5	13.5
+#96CEBC	2500	36	"implementation | rating 2500
+68 / 417 problems
+16.3% prevalence"	implementation | 2500	2450	2550	35.5	36.5
+#E3F0E5	2500	16	"interactive | rating 2500
+14 / 417 problems
+3.4% prevalence"	interactive | 2500	2450	2550	15.5	16.5
+#45A398	2500	37	"math | rating 2500
+113 / 417 problems
+27.1% prevalence"	math | 2500	2450	2550	36.5	37.5
+#E7F2E7	2500	11	"matrices | rating 2500
+10 / 417 problems
+2.4% prevalence"	matrices | 2500	2450	2550	10.5	11.5
+#EFF6EB	2500	6	"meet-in-the-middle | rating 2500
+3 / 417 problems
+0.7% prevalence"	meet-in-the-middle | 2500	2450	2550	5.5	6.5
+#D4EADD	2500	26	"number theory | rating 2500
+27 / 417 problems
+6.5% prevalence"	number theory | 2500	2450	2550	25.5	26.5
+#DFEFE3	2500	14	"probabilities | rating 2500
+17 / 417 problems
+4.1% prevalence"	probabilities | 2500	2450	2550	13.5	14.5
+#F1F7EC	2500	2	"schedules | rating 2500
+1 / 417 problems
+0.2% prevalence"	schedules | 2500	2450	2550	1.5	2.5
+#E7F2E7	2500	15	"shortest paths | rating 2500
+10 / 417 problems
+2.4% prevalence"	shortest paths | 2500	2450	2550	14.5	15.5
+#C5E3D4	2500	30	"sortings | rating 2500
+41 / 417 problems
+9.8% prevalence"	sortings | 2500	2450	2550	29.5	30.5
+#EEF5EB	2500	8	"string suffix structures | rating 2500
+4 / 417 problems
+1.0% prevalence"	string suffix structures | 2500	2450	2550	7.5	8.5
+#DCEDE1	2500	24	"strings | rating 2500
+20 / 417 problems
+4.8% prevalence"	strings | 2500	2450	2550	23.5	24.5
+#EDF5EA	2500	7	"ternary search | rating 2500
+5 / 417 problems
+1.2% prevalence"	ternary search | 2500	2450	2550	6.5	7.5
+#96CEBC	2500	27	"trees | rating 2500
+68 / 417 problems
+16.3% prevalence"	trees | 2500	2450	2550	26.5	27.5
+#CDE7D9	2500	22	"two pointers | rating 2500
+34 / 417 problems
+8.2% prevalence"	two pointers | 2500	2450	2550	21.5	22.5
+#EBF4E9	2600	19	"*special | rating 2600
+5 / 350 problems
+1.4% prevalence"	*special | 2600	2550	2650	18.5	19.5
+#EDF5EA	2600	5	"2-sat | rating 2600
+4 / 350 problems
+1.1% prevalence"	2-sat | 2600	2550	2650	4.5	5.5
+#C5E4D5	2600	31	"binary search | rating 2600
+34 / 350 problems
+9.7% prevalence"	binary search | 2600	2550	2650	30.5	31.5
+#BCDFD0	2600	23	"bitmasks | rating 2600
+39 / 350 problems
+11.1% prevalence"	bitmasks | 2600	2550	2650	22.5	23.5
+#9CD1BF	2600	32	"brute force | rating 2600
+54 / 350 problems
+15.4% prevalence"	brute force | 2600	2550	2650	31.5	32.5
+#F1F6EC	2600	3	"chinese remainder theorem | rating 2600
+1 / 350 problems
+0.3% prevalence"	chinese remainder theorem | 2600	2550	2650	2.5	3.5
+#A9D7C6	2600	25	"combinatorics | rating 2600
+48 / 350 problems
+13.7% prevalence"	combinatorics | 2600	2550	2650	24.5	25.5
+#F2F7ED	2600	1	"communication | rating 2600
+0 / 350 problems
+0.0% prevalence"	communication | 2600	2550	2650	0.5	1.5
+#8FCBB9	2600	34	"constructive algorithms | rating 2600
+60 / 350 problems
+17.1% prevalence"	constructive algorithms | 2600	2550	2650	33.5	34.5
+#4CA79A	2600	33	"data structures | rating 2600
+92 / 350 problems
+26.3% prevalence"	data structures | 2600	2550	2650	32.5	33.5
+#B3DBCB	2600	28	"dfs and similar | rating 2600
+43 / 350 problems
+12.3% prevalence"	dfs and similar | 2600	2550	2650	27.5	28.5
+#C4E3D4	2600	18	"divide and conquer | rating 2600
+35 / 350 problems
+10.0% prevalence"	divide and conquer | 2600	2550	2650	17.5	18.5
+#1B7380	2600	35	"dp | rating 2600
+133 / 350 problems
+38.0% prevalence"	dp | 2600	2550	2650	34.5	35.5
+#D8ECDF	2600	21	"dsu | rating 2600
+20 / 350 problems
+5.7% prevalence"	dsu | 2600	2550	2650	20.5	21.5
+#EEF5EB	2600	4	"expression parsing | rating 2600
+3 / 350 problems
+0.9% prevalence"	expression parsing | 2600	2550	2650	3.5	4.5
+#E5F1E6	2600	10	"fft | rating 2600
+10 / 350 problems
+2.9% prevalence"	fft | 2600	2550	2650	9.5	10.5
+#E8F2E7	2600	12	"flows | rating 2600
+8 / 350 problems
+2.3% prevalence"	flows | 2600	2550	2650	11.5	12.5
+#E6F2E7	2600	17	"games | rating 2600
+9 / 350 problems
+2.6% prevalence"	games | 2600	2550	2650	16.5	17.5
+#D4EADD	2600	20	"geometry | rating 2600
+23 / 350 problems
+6.6% prevalence"	geometry | 2600	2550	2650	19.5	20.5
+#EAF4E9	2600	9	"graph matchings | rating 2600
+6 / 350 problems
+1.7% prevalence"	graph matchings | 2600	2550	2650	8.5	9.5
+#77C1AD	2600	29	"graphs | rating 2600
+71 / 350 problems
+20.3% prevalence"	graphs | 2600	2550	2650	28.5	29.5
+#79C2AE	2600	38	"greedy | rating 2600
+70 / 350 problems
+20.0% prevalence"	greedy | 2600	2550	2650	37.5	38.5
+#E1F0E4	2600	13	"hashing | rating 2600
+13 / 350 problems
+3.7% prevalence"	hashing | 2600	2550	2650	12.5	13.5
+#BEE0D1	2600	36	"implementation | rating 2600
+38 / 350 problems
+10.9% prevalence"	implementation | 2600	2550	2650	35.5	36.5
+#D9ECDF	2600	16	"interactive | rating 2600
+19 / 350 problems
+5.4% prevalence"	interactive | 2600	2550	2650	15.5	16.5
+#3B9E94	2600	37	"math | rating 2600
+99 / 350 problems
+28.3% prevalence"	math | 2600	2550	2650	36.5	37.5
+#E5F1E6	2600	11	"matrices | rating 2600
+10 / 350 problems
+2.9% prevalence"	matrices | 2600	2550	2650	10.5	11.5
+#EDF5EA	2600	6	"meet-in-the-middle | rating 2600
+4 / 350 problems
+1.1% prevalence"	meet-in-the-middle | 2600	2550	2650	5.5	6.5
+#C7E4D5	2600	26	"number theory | rating 2600
+33 / 350 problems
+9.4% prevalence"	number theory | 2600	2550	2650	25.5	26.5
+#D4EADD	2600	14	"probabilities | rating 2600
+23 / 350 problems
+6.6% prevalence"	probabilities | 2600	2550	2650	13.5	14.5
+#F2F7ED	2600	2	"schedules | rating 2600
+0 / 350 problems
+0.0% prevalence"	schedules | 2600	2550	2650	1.5	2.5
+#DAEDE0	2600	15	"shortest paths | rating 2600
+18 / 350 problems
+5.1% prevalence"	shortest paths | 2600	2550	2650	14.5	15.5
+#D5EADD	2600	30	"sortings | rating 2600
+22 / 350 problems
+6.3% prevalence"	sortings | 2600	2550	2650	29.5	30.5
+#E8F2E7	2600	8	"string suffix structures | rating 2600
+8 / 350 problems
+2.3% prevalence"	string suffix structures | 2600	2550	2650	7.5	8.5
+#D4EADD	2600	24	"strings | rating 2600
+23 / 350 problems
+6.6% prevalence"	strings | 2600	2550	2650	23.5	24.5
+#F1F6EC	2600	7	"ternary search | rating 2600
+1 / 350 problems
+0.3% prevalence"	ternary search | 2600	2550	2650	6.5	7.5
+#A3D4C2	2600	27	"trees | rating 2600
+51 / 350 problems
+14.6% prevalence"	trees | 2600	2550	2650	26.5	27.5
+#DAEDE0	2600	22	"two pointers | rating 2600
+18 / 350 problems
+5.1% prevalence"	two pointers | 2600	2550	2650	21.5	22.5
+#E3F1E5	2700	19	"*special | rating 2700
+10 / 313 problems
+3.2% prevalence"	*special | 2700	2650	2750	18.5	19.5
+#EEF5EB	2700	5	"2-sat | rating 2700
+3 / 313 problems
+1.0% prevalence"	2-sat | 2700	2650	2750	4.5	5.5
+#B7DDCD	2700	31	"binary search | rating 2700
+37 / 313 problems
+11.8% prevalence"	binary search | 2700	2650	2750	30.5	31.5
+#BBDFCF	2700	23	"bitmasks | rating 2700
+35 / 313 problems
+11.2% prevalence"	bitmasks | 2700	2650	2750	22.5	23.5
+#9FD2C1	2700	32	"brute force | rating 2700
+47 / 313 problems
+15.0% prevalence"	brute force | 2700	2650	2750	31.5	32.5
+#F1F6EC	2700	3	"chinese remainder theorem | rating 2700
+1 / 313 problems
+0.3% prevalence"	chinese remainder theorem | 2700	2650	2750	2.5	3.5
+#9DD1C0	2700	25	"combinatorics | rating 2700
+48 / 313 problems
+15.3% prevalence"	combinatorics | 2700	2650	2750	24.5	25.5
+#F1F6EC	2700	1	"communication | rating 2700
+1 / 313 problems
+0.3% prevalence"	communication | 2700	2650	2750	0.5	1.5
+#93CDBB	2700	34	"constructive algorithms | rating 2700
+52 / 313 problems
+16.6% prevalence"	constructive algorithms | 2700	2650	2750	33.5	34.5
+#3FA096	2700	33	"data structures | rating 2700
+87 / 313 problems
+27.8% prevalence"	data structures | 2700	2650	2750	32.5	33.5
+#ABD8C7	2700	28	"dfs and similar | rating 2700
+42 / 313 problems
+13.4% prevalence"	dfs and similar | 2700	2650	2750	27.5	28.5
+#CFE8DA	2700	18	"divide and conquer | rating 2700
+24 / 313 problems
+7.7% prevalence"	divide and conquer | 2700	2650	2750	17.5	18.5
+#1F7B83	2700	35	"dp | rating 2700
+113 / 313 problems
+36.1% prevalence"	dp | 2700	2650	2750	34.5	35.5
+#D6EBDE	2700	21	"dsu | rating 2700
+19 / 313 problems
+6.1% prevalence"	dsu | 2700	2650	2750	20.5	21.5
+#F2F7ED	2700	4	"expression parsing | rating 2700
+0 / 313 problems
+0.0% prevalence"	expression parsing | 2700	2650	2750	3.5	4.5
+#E5F1E6	2700	10	"fft | rating 2700
+9 / 313 problems
+2.9% prevalence"	fft | 2700	2650	2750	9.5	10.5
+#E3F1E5	2700	12	"flows | rating 2700
+10 / 313 problems
+3.2% prevalence"	flows | 2700	2650	2750	11.5	12.5
+#DDEEE2	2700	17	"games | rating 2700
+14 / 313 problems
+4.5% prevalence"	games | 2700	2650	2750	16.5	17.5
+#CAE6D7	2700	20	"geometry | rating 2700
+27 / 313 problems
+8.6% prevalence"	geometry | 2700	2650	2750	19.5	20.5
+#EEF5EB	2700	9	"graph matchings | rating 2700
+3 / 313 problems
+1.0% prevalence"	graph matchings | 2700	2650	2750	8.5	9.5
+#96CEBC	2700	29	"graphs | rating 2700
+51 / 313 problems
+16.3% prevalence"	graphs | 2700	2650	2750	28.5	29.5
+#85C7B3	2700	38	"greedy | rating 2700
+58 / 313 problems
+18.5% prevalence"	greedy | 2700	2650	2750	37.5	38.5
+#DBEDE0	2700	13	"hashing | rating 2700
+16 / 313 problems
+5.1% prevalence"	hashing | 2700	2650	2750	12.5	13.5
+#A6D6C4	2700	36	"implementation | rating 2700
+44 / 313 problems
+14.1% prevalence"	implementation | 2700	2650	2750	35.5	36.5
+#DDEEE2	2700	16	"interactive | rating 2700
+14 / 313 problems
+4.5% prevalence"	interactive | 2700	2650	2750	15.5	16.5
+#399E94	2700	37	"math | rating 2700
+89 / 313 problems
+28.4% prevalence"	math | 2700	2650	2750	36.5	37.5
+#D5EADD	2700	11	"matrices | rating 2700
+20 / 313 problems
+6.4% prevalence"	matrices | 2700	2650	2750	10.5	11.5
+#EEF5EB	2700	6	"meet-in-the-middle | rating 2700
+3 / 313 problems
+1.0% prevalence"	meet-in-the-middle | 2700	2650	2750	5.5	6.5
+#D2E9DB	2700	26	"number theory | rating 2700
+22 / 313 problems
+7.0% prevalence"	number theory | 2700	2650	2750	25.5	26.5
+#D6EBDE	2700	14	"probabilities | rating 2700
+19 / 313 problems
+6.1% prevalence"	probabilities | 2700	2650	2750	13.5	14.5
+#F2F7ED	2700	2	"schedules | rating 2700
+0 / 313 problems
+0.0% prevalence"	schedules | 2700	2650	2750	1.5	2.5
+#DFEFE3	2700	15	"shortest paths | rating 2700
+13 / 313 problems
+4.2% prevalence"	shortest paths | 2700	2650	2750	14.5	15.5
+#DBEDE0	2700	30	"sortings | rating 2700
+16 / 313 problems
+5.1% prevalence"	sortings | 2700	2650	2750	29.5	30.5
+#E6F2E7	2700	8	"string suffix structures | rating 2700
+8 / 313 problems
+2.6% prevalence"	string suffix structures | 2700	2650	2750	7.5	8.5
+#DBEDE0	2700	24	"strings | rating 2700
+16 / 313 problems
+5.1% prevalence"	strings | 2700	2650	2750	23.5	24.5
+#F2F7ED	2700	7	"ternary search | rating 2700
+0 / 313 problems
+0.0% prevalence"	ternary search | 2700	2650	2750	6.5	7.5
+#8CCAB7	2700	27	"trees | rating 2700
+55 / 313 problems
+17.6% prevalence"	trees | 2700	2650	2750	26.5	27.5
+#DCEDE1	2700	22	"two pointers | rating 2700
+15 / 313 problems
+4.8% prevalence"	two pointers | 2700	2650	2750	21.5	22.5
+#E9F3E8	2800	19	"*special | rating 2800
+5 / 262 problems
+1.9% prevalence"	*special | 2800	2750	2850	18.5	19.5
+#EFF5EB	2800	5	"2-sat | rating 2800
+2 / 262 problems
+0.8% prevalence"	2-sat | 2800	2750	2850	4.5	5.5
+#C6E4D5	2800	31	"binary search | rating 2800
+25 / 262 problems
+9.5% prevalence"	binary search | 2800	2750	2850	30.5	31.5
+#CDE7D9	2800	23	"bitmasks | rating 2800
+21 / 262 problems
+8.0% prevalence"	bitmasks | 2800	2750	2850	22.5	23.5
+#A3D4C3	2800	32	"brute force | rating 2800
+38 / 262 problems
+14.5% prevalence"	brute force | 2800	2750	2850	31.5	32.5
+#EFF5EB	2800	3	"chinese remainder theorem | rating 2800
+2 / 262 problems
+0.8% prevalence"	chinese remainder theorem | 2800	2750	2850	2.5	3.5
+#B1DACA	2800	25	"combinatorics | rating 2800
+33 / 262 problems
+12.6% prevalence"	combinatorics | 2800	2750	2850	24.5	25.5
+#F2F7ED	2800	1	"communication | rating 2800
+0 / 262 problems
+0.0% prevalence"	communication | 2800	2750	2850	0.5	1.5
+#95CEBB	2800	34	"constructive algorithms | rating 2800
+43 / 262 problems
+16.4% prevalence"	constructive algorithms | 2800	2750	2850	33.5	34.5
+#248889	2800	33	"data structures | rating 2800
+87 / 262 problems
+33.2% prevalence"	data structures | 2800	2750	2850	32.5	33.5
+#9DD2C0	2800	28	"dfs and similar | rating 2800
+40 / 262 problems
+15.3% prevalence"	dfs and similar | 2800	2750	2850	27.5	28.5
+#C2E2D3	2800	18	"divide and conquer | rating 2800
+27 / 262 problems
+10.3% prevalence"	divide and conquer | 2800	2750	2850	17.5	18.5
+#207E85	2800	35	"dp | rating 2800
+93 / 262 problems
+35.5% prevalence"	dp | 2800	2750	2850	34.5	35.5
+#D6EBDE	2800	21	"dsu | rating 2800
+16 / 262 problems
+6.1% prevalence"	dsu | 2800	2750	2850	20.5	21.5
+#F2F7ED	2800	4	"expression parsing | rating 2800
+0 / 262 problems
+0.0% prevalence"	expression parsing | 2800	2750	2850	3.5	4.5
+#E2F0E4	2800	10	"fft | rating 2800
+9 / 262 problems
+3.4% prevalence"	fft | 2800	2750	2850	9.5	10.5
+#E0EFE3	2800	12	"flows | rating 2800
+10 / 262 problems
+3.8% prevalence"	flows | 2800	2750	2850	11.5	12.5
+#EBF4E9	2800	17	"games | rating 2800
+4 / 262 problems
+1.5% prevalence"	games | 2800	2750	2850	16.5	17.5
+#D8ECDF	2800	20	"geometry | rating 2800
+15 / 262 problems
+5.7% prevalence"	geometry | 2800	2750	2850	19.5	20.5
+#E2F0E4	2800	9	"graph matchings | rating 2800
+9 / 262 problems
+3.4% prevalence"	graph matchings | 2800	2750	2850	8.5	9.5
+#75BFAC	2800	29	"graphs | rating 2800
+54 / 262 problems
+20.6% prevalence"	graphs | 2800	2750	2850	28.5	29.5
+#7DC4B0	2800	38	"greedy | rating 2800
+51 / 262 problems
+19.5% prevalence"	greedy | 2800	2750	2850	37.5	38.5
+#DFEFE2	2800	13	"hashing | rating 2800
+11 / 262 problems
+4.2% prevalence"	hashing | 2800	2750	2850	12.5	13.5
+#ACD8C7	2800	36	"implementation | rating 2800
+35 / 262 problems
+13.4% prevalence"	implementation | 2800	2750	2850	35.5	36.5
+#D9ECE0	2800	16	"interactive | rating 2800
+14 / 262 problems
+5.3% prevalence"	interactive | 2800	2750	2850	15.5	16.5
+#42A297	2800	37	"math | rating 2800
+72 / 262 problems
+27.5% prevalence"	math | 2800	2750	2850	36.5	37.5
+#E8F2E7	2800	11	"matrices | rating 2800
+6 / 262 problems
+2.3% prevalence"	matrices | 2800	2750	2850	10.5	11.5
+#EDF5EA	2800	6	"meet-in-the-middle | rating 2800
+3 / 262 problems
+1.1% prevalence"	meet-in-the-middle | 2800	2750	2850	5.5	6.5
+#D4EADD	2800	26	"number theory | rating 2800
+17 / 262 problems
+6.5% prevalence"	number theory | 2800	2750	2850	25.5	26.5
+#CDE7D9	2800	14	"probabilities | rating 2800
+21 / 262 problems
+8.0% prevalence"	probabilities | 2800	2750	2850	13.5	14.5
+#F2F7ED	2800	2	"schedules | rating 2800
+0 / 262 problems
+0.0% prevalence"	schedules | 2800	2750	2850	1.5	2.5
+#DDEEE1	2800	15	"shortest paths | rating 2800
+12 / 262 problems
+4.6% prevalence"	shortest paths | 2800	2750	2850	14.5	15.5
+#D6EBDE	2800	30	"sortings | rating 2800
+16 / 262 problems
+6.1% prevalence"	sortings | 2800	2750	2850	29.5	30.5
+#E2F0E4	2800	8	"string suffix structures | rating 2800
+9 / 262 problems
+3.4% prevalence"	string suffix structures | 2800	2750	2850	7.5	8.5
+#D8ECDF	2800	24	"strings | rating 2800
+15 / 262 problems
+5.7% prevalence"	strings | 2800	2750	2850	23.5	24.5
+#F2F7ED	2800	7	"ternary search | rating 2800
+0 / 262 problems
+0.0% prevalence"	ternary search | 2800	2750	2850	6.5	7.5
+#7DC4B0	2800	27	"trees | rating 2800
+51 / 262 problems
+19.5% prevalence"	trees | 2800	2750	2850	26.5	27.5
+#DFEFE2	2800	22	"two pointers | rating 2800
+11 / 262 problems
+4.2% prevalence"	two pointers | 2800	2750	2850	21.5	22.5
+#E1F0E4	2900	19	"*special | rating 2900
+9 / 242 problems
+3.7% prevalence"	*special | 2900	2850	2950	18.5	19.5
+#F2F7ED	2900	5	"2-sat | rating 2900
+0 / 242 problems
+0.0% prevalence"	2-sat | 2900	2850	2950	4.5	5.5
+#CAE6D7	2900	31	"binary search | rating 2900
+21 / 242 problems
+8.7% prevalence"	binary search | 2900	2850	2950	30.5	31.5
+#D2E9DB	2900	23	"bitmasks | rating 2900
+17 / 242 problems
+7.0% prevalence"	bitmasks | 2900	2850	2950	22.5	23.5
+#91CCB9	2900	32	"brute force | rating 2900
+41 / 242 problems
+16.9% prevalence"	brute force | 2900	2850	2950	31.5	32.5
+#EEF5EB	2900	3	"chinese remainder theorem | rating 2900
+2 / 242 problems
+0.8% prevalence"	chinese remainder theorem | 2900	2850	2950	2.5	3.5
+#9AD0BE	2900	25	"combinatorics | rating 2900
+38 / 242 problems
+15.7% prevalence"	combinatorics | 2900	2850	2950	24.5	25.5
+#F0F6EC	2900	1	"communication | rating 2900
+1 / 242 problems
+0.4% prevalence"	communication | 2900	2850	2950	0.5	1.5
+#B3DBCB	2900	34	"constructive algorithms | rating 2900
+30 / 242 problems
+12.4% prevalence"	constructive algorithms | 2900	2850	2950	33.5	34.5
+#66B6A5	2900	33	"data structures | rating 2900
+55 / 242 problems
+22.7% prevalence"	data structures | 2900	2850	2950	32.5	33.5
+#C6E4D5	2900	28	"dfs and similar | rating 2900
+23 / 242 problems
+9.5% prevalence"	dfs and similar | 2900	2850	2950	27.5	28.5
+#DBEDE1	2900	18	"divide and conquer | rating 2900
+12 / 242 problems
+5.0% prevalence"	divide and conquer | 2900	2850	2950	17.5	18.5
+#349C92	2900	35	"dp | rating 2900
+70 / 242 problems
+28.9% prevalence"	dp | 2900	2850	2950	34.5	35.5
+#E5F1E6	2900	21	"dsu | rating 2900
+7 / 242 problems
+2.9% prevalence"	dsu | 2900	2850	2950	20.5	21.5
+#F2F7ED	2900	4	"expression parsing | rating 2900
+0 / 242 problems
+0.0% prevalence"	expression parsing | 2900	2850	2950	3.5	4.5
+#E5F1E6	2900	10	"fft | rating 2900
+7 / 242 problems
+2.9% prevalence"	fft | 2900	2850	2950	9.5	10.5
+#DFEFE3	2900	12	"flows | rating 2900
+10 / 242 problems
+4.1% prevalence"	flows | 2900	2850	2950	11.5	12.5
+#EAF4E9	2900	17	"games | rating 2900
+4 / 242 problems
+1.7% prevalence"	games | 2900	2850	2950	16.5	17.5
+#CEE7D9	2900	20	"geometry | rating 2900
+19 / 242 problems
+7.9% prevalence"	geometry | 2900	2850	2950	19.5	20.5
+#EAF4E9	2900	9	"graph matchings | rating 2900
+4 / 242 problems
+1.7% prevalence"	graph matchings | 2900	2850	2950	8.5	9.5
+#B3DBCB	2900	29	"graphs | rating 2900
+30 / 242 problems
+12.4% prevalence"	graphs | 2900	2850	2950	28.5	29.5
+#7EC4B0	2900	38	"greedy | rating 2900
+47 / 242 problems
+19.4% prevalence"	greedy | 2900	2850	2950	37.5	38.5
+#E7F2E7	2900	13	"hashing | rating 2900
+6 / 242 problems
+2.5% prevalence"	hashing | 2900	2850	2950	12.5	13.5
+#CEE7D9	2900	36	"implementation | rating 2900
+19 / 242 problems
+7.9% prevalence"	implementation | 2900	2850	2950	35.5	36.5
+#DDEEE2	2900	16	"interactive | rating 2900
+11 / 242 problems
+4.5% prevalence"	interactive | 2900	2850	2950	15.5	16.5
+#2C9890	2900	37	"math | rating 2900
+72 / 242 problems
+29.8% prevalence"	math | 2900	2850	2950	36.5	37.5
+#E3F0E5	2900	11	"matrices | rating 2900
+8 / 242 problems
+3.3% prevalence"	matrices | 2900	2850	2950	10.5	11.5
+#EAF4E9	2900	6	"meet-in-the-middle | rating 2900
+4 / 242 problems
+1.7% prevalence"	meet-in-the-middle | 2900	2850	2950	5.5	6.5
+#BCDFD0	2900	26	"number theory | rating 2900
+27 / 242 problems
+11.2% prevalence"	number theory | 2900	2850	2950	25.5	26.5
+#DBEDE1	2900	14	"probabilities | rating 2900
+12 / 242 problems
+5.0% prevalence"	probabilities | 2900	2850	2950	13.5	14.5
+#F2F7ED	2900	2	"schedules | rating 2900
+0 / 242 problems
+0.0% prevalence"	schedules | 2900	2850	2950	1.5	2.5
+#E7F2E7	2900	15	"shortest paths | rating 2900
+6 / 242 problems
+2.5% prevalence"	shortest paths | 2900	2850	2950	14.5	15.5
+#E1F0E4	2900	30	"sortings | rating 2900
+9 / 242 problems
+3.7% prevalence"	sortings | 2900	2850	2950	29.5	30.5
+#EAF4E9	2900	8	"string suffix structures | rating 2900
+4 / 242 problems
+1.7% prevalence"	string suffix structures | 2900	2850	2950	7.5	8.5
+#E1F0E4	2900	24	"strings | rating 2900
+9 / 242 problems
+3.7% prevalence"	strings | 2900	2850	2950	23.5	24.5
+#F2F7ED	2900	7	"ternary search | rating 2900
+0 / 242 problems
+0.0% prevalence"	ternary search | 2900	2850	2950	6.5	7.5
+#B6DCCC	2900	27	"trees | rating 2900
+29 / 242 problems
+12.0% prevalence"	trees | 2900	2850	2950	26.5	27.5
+#E7F2E7	2900	22	"two pointers | rating 2900
+6 / 242 problems
+2.5% prevalence"	two pointers | 2900	2850	2950	21.5	22.5
+#E9F3E8	3000	19	"*special | rating 3000
+4 / 200 problems
+2.0% prevalence"	*special | 3000	2950	3050	18.5	19.5
+#F2F7ED	3000	5	"2-sat | rating 3000
+0 / 200 problems
+0.0% prevalence"	2-sat | 3000	2950	3050	4.5	5.5
+#AED9C8	3000	31	"binary search | rating 3000
+26 / 200 problems
+13.0% prevalence"	binary search | 3000	2950	3050	30.5	31.5
+#C4E3D4	3000	23	"bitmasks | rating 3000
+20 / 200 problems
+10.0% prevalence"	bitmasks | 3000	2950	3050	22.5	23.5
+#B9DECE	3000	32	"brute force | rating 3000
+23 / 200 problems
+11.5% prevalence"	brute force | 3000	2950	3050	31.5	32.5
+#F2F7ED	3000	3	"chinese remainder theorem | rating 3000
+0 / 200 problems
+0.0% prevalence"	chinese remainder theorem | 3000	2950	3050	2.5	3.5
+#CDE7D9	3000	25	"combinatorics | rating 3000
+16 / 200 problems
+8.0% prevalence"	combinatorics | 3000	2950	3050	24.5	25.5
+#F2F7ED	3000	1	"communication | rating 3000
+0 / 200 problems
+0.0% prevalence"	communication | 3000	2950	3050	0.5	1.5
+#98CFBD	3000	34	"constructive algorithms | rating 3000
+32 / 200 problems
+16.0% prevalence"	constructive algorithms | 3000	2950	3050	33.5	34.5
+#228286	3000	33	"data structures | rating 3000
+69 / 200 problems
+34.5% prevalence"	data structures | 3000	2950	3050	32.5	33.5
+#A7D6C5	3000	28	"dfs and similar | rating 3000
+28 / 200 problems
+14.0% prevalence"	dfs and similar | 3000	2950	3050	27.5	28.5
+#B9DECE	3000	18	"divide and conquer | rating 3000
+23 / 200 problems
+11.5% prevalence"	divide and conquer | 3000	2950	3050	17.5	18.5
+#218086	3000	35	"dp | rating 3000
+70 / 200 problems
+35.0% prevalence"	dp | 3000	2950	3050	34.5	35.5
+#E0EFE3	3000	21	"dsu | rating 3000
+8 / 200 problems
+4.0% prevalence"	dsu | 3000	2950	3050	20.5	21.5
+#F0F6EC	3000	4	"expression parsing | rating 3000
+1 / 200 problems
+0.5% prevalence"	expression parsing | 3000	2950	3050	3.5	4.5
+#E4F1E5	3000	10	"fft | rating 3000
+6 / 200 problems
+3.0% prevalence"	fft | 3000	2950	3050	9.5	10.5
+#D9ECDF	3000	12	"flows | rating 3000
+11 / 200 problems
+5.5% prevalence"	flows | 3000	2950	3050	11.5	12.5
+#E9F3E8	3000	17	"games | rating 3000
+4 / 200 problems
+2.0% prevalence"	games | 3000	2950	3050	16.5	17.5
+#D4EADD	3000	20	"geometry | rating 3000
+13 / 200 problems
+6.5% prevalence"	geometry | 3000	2950	3050	19.5	20.5
+#EDF5EA	3000	9	"graph matchings | rating 3000
+2 / 200 problems
+1.0% prevalence"	graph matchings | 3000	2950	3050	8.5	9.5
+#68B7A6	3000	29	"graphs | rating 3000
+45 / 200 problems
+22.5% prevalence"	graphs | 3000	2950	3050	28.5	29.5
+#9CD1BF	3000	38	"greedy | rating 3000
+31 / 200 problems
+15.5% prevalence"	greedy | 3000	2950	3050	37.5	38.5
+#E0EFE3	3000	13	"hashing | rating 3000
+8 / 200 problems
+4.0% prevalence"	hashing | 3000	2950	3050	12.5	13.5
+#C6E4D5	3000	36	"implementation | rating 3000
+19 / 200 problems
+9.5% prevalence"	implementation | 3000	2950	3050	35.5	36.5
+#D0E8DA	3000	16	"interactive | rating 3000
+15 / 200 problems
+7.5% prevalence"	interactive | 3000	2950	3050	15.5	16.5
+#72BEAB	3000	37	"math | rating 3000
+42 / 200 problems
+21.0% prevalence"	math | 3000	2950	3050	36.5	37.5
+#E4F1E5	3000	11	"matrices | rating 3000
+6 / 200 problems
+3.0% prevalence"	matrices | 3000	2950	3050	10.5	11.5
+#F0F6EC	3000	6	"meet-in-the-middle | rating 3000
+1 / 200 problems
+0.5% prevalence"	meet-in-the-middle | 3000	2950	3050	5.5	6.5
+#D9ECDF	3000	26	"number theory | rating 3000
+11 / 200 problems
+5.5% prevalence"	number theory | 3000	2950	3050	25.5	26.5
+#DDEEE2	3000	14	"probabilities | rating 3000
+9 / 200 problems
+4.5% prevalence"	probabilities | 3000	2950	3050	13.5	14.5
+#F2F7ED	3000	2	"schedules | rating 3000
+0 / 200 problems
+0.0% prevalence"	schedules | 3000	2950	3050	1.5	2.5
+#D4EADD	3000	15	"shortest paths | rating 3000
+13 / 200 problems
+6.5% prevalence"	shortest paths | 3000	2950	3050	14.5	15.5
+#D9ECDF	3000	30	"sortings | rating 3000
+11 / 200 problems
+5.5% prevalence"	sortings | 3000	2950	3050	29.5	30.5
+#E9F3E8	3000	8	"string suffix structures | rating 3000
+4 / 200 problems
+2.0% prevalence"	string suffix structures | 3000	2950	3050	7.5	8.5
+#D9ECDF	3000	24	"strings | rating 3000
+11 / 200 problems
+5.5% prevalence"	strings | 3000	2950	3050	23.5	24.5
+#F2F7ED	3000	7	"ternary search | rating 3000
+0 / 200 problems
+0.0% prevalence"	ternary search | 3000	2950	3050	6.5	7.5
+#81C5B2	3000	27	"trees | rating 3000
+38 / 200 problems
+19.0% prevalence"	trees | 3000	2950	3050	26.5	27.5
+#E0EFE3	3000	22	"two pointers | rating 3000
+8 / 200 problems
+4.0% prevalence"	two pointers | 3000	2950	3050	21.5	22.5
+#E8F2E7	3100	19	"*special | rating 3100
+4 / 175 problems
+2.3% prevalence"	*special | 3100	3050	3150	18.5	19.5
+#EFF6EC	3100	5	"2-sat | rating 3100
+1 / 175 problems
+0.6% prevalence"	2-sat | 3100	3050	3150	4.5	5.5
+#BEE0D1	3100	31	"binary search | rating 3100
+19 / 175 problems
+10.9% prevalence"	binary search | 3100	3050	3150	30.5	31.5
+#D8ECDF	3100	23	"bitmasks | rating 3100
+10 / 175 problems
+5.7% prevalence"	bitmasks | 3100	3050	3150	22.5	23.5
+#C2E2D3	3100	32	"brute force | rating 3100
+18 / 175 problems
+10.3% prevalence"	brute force | 3100	3050	3150	31.5	32.5
+#EFF6EC	3100	3	"chinese remainder theorem | rating 3100
+1 / 175 problems
+0.6% prevalence"	chinese remainder theorem | 3100	3050	3150	2.5	3.5
+#C5E4D5	3100	25	"combinatorics | rating 3100
+17 / 175 problems
+9.7% prevalence"	combinatorics | 3100	3050	3150	24.5	25.5
+#F2F7ED	3100	1	"communication | rating 3100
+0 / 175 problems
+0.0% prevalence"	communication | 3100	3050	3150	0.5	1.5
+#9CD1BF	3100	34	"constructive algorithms | rating 3100
+27 / 175 problems
+15.4% prevalence"	constructive algorithms | 3100	3050	3150	33.5	34.5
+#389D93	3100	33	"data structures | rating 3100
+50 / 175 problems
+28.6% prevalence"	data structures | 3100	3050	3150	32.5	33.5
+#D5EADD	3100	28	"dfs and similar | rating 3100
+11 / 175 problems
+6.3% prevalence"	dfs and similar | 3100	3050	3150	27.5	28.5
+#E2F0E4	3100	18	"divide and conquer | rating 3100
+6 / 175 problems
+3.4% prevalence"	divide and conquer | 3100	3050	3150	17.5	18.5
+#54AC9E	3100	35	"dp | rating 3100
+44 / 175 problems
+25.1% prevalence"	dp | 3100	3050	3150	34.5	35.5
+#E2F0E4	3100	21	"dsu | rating 3100
+6 / 175 problems
+3.4% prevalence"	dsu | 3100	3050	3150	20.5	21.5
+#F2F7ED	3100	4	"expression parsing | rating 3100
+0 / 175 problems
+0.0% prevalence"	expression parsing | 3100	3050	3150	3.5	4.5
+#D5EADD	3100	10	"fft | rating 3100
+11 / 175 problems
+6.3% prevalence"	fft | 3100	3050	3150	9.5	10.5
+#DAEDE0	3100	12	"flows | rating 3100
+9 / 175 problems
+5.1% prevalence"	flows | 3100	3050	3150	11.5	12.5
+#E5F1E6	3100	17	"games | rating 3100
+5 / 175 problems
+2.9% prevalence"	games | 3100	3050	3150	16.5	17.5
+#DAEDE0	3100	20	"geometry | rating 3100
+9 / 175 problems
+5.1% prevalence"	geometry | 3100	3050	3150	19.5	20.5
+#E2F0E4	3100	9	"graph matchings | rating 3100
+6 / 175 problems
+3.4% prevalence"	graph matchings | 3100	3050	3150	8.5	9.5
+#C2E2D3	3100	29	"graphs | rating 3100
+18 / 175 problems
+10.3% prevalence"	graphs | 3100	3050	3150	28.5	29.5
+#98CFBD	3100	38	"greedy | rating 3100
+28 / 175 problems
+16.0% prevalence"	greedy | 3100	3050	3150	37.5	38.5
+#EDF5EA	3100	13	"hashing | rating 3100
+2 / 175 problems
+1.1% prevalence"	hashing | 3100	3050	3150	12.5	13.5
+#CBE6D8	3100	36	"implementation | rating 3100
+15 / 175 problems
+8.6% prevalence"	implementation | 3100	3050	3150	35.5	36.5
+#E5F1E6	3100	16	"interactive | rating 3100
+5 / 175 problems
+2.9% prevalence"	interactive | 3100	3050	3150	15.5	16.5
+#389D93	3100	37	"math | rating 3100
+50 / 175 problems
+28.6% prevalence"	math | 3100	3050	3150	36.5	37.5
+#E2F0E4	3100	11	"matrices | rating 3100
+6 / 175 problems
+3.4% prevalence"	matrices | 3100	3050	3150	10.5	11.5
+#EDF5EA	3100	6	"meet-in-the-middle | rating 3100
+2 / 175 problems
+1.1% prevalence"	meet-in-the-middle | 3100	3050	3150	5.5	6.5
+#D0E8DA	3100	26	"number theory | rating 3100
+13 / 175 problems
+7.4% prevalence"	number theory | 3100	3050	3150	25.5	26.5
+#DAEDE0	3100	14	"probabilities | rating 3100
+9 / 175 problems
+5.1% prevalence"	probabilities | 3100	3050	3150	13.5	14.5
+#F2F7ED	3100	2	"schedules | rating 3100
+0 / 175 problems
+0.0% prevalence"	schedules | 3100	3050	3150	1.5	2.5
+#E8F2E7	3100	15	"shortest paths | rating 3100
+4 / 175 problems
+2.3% prevalence"	shortest paths | 3100	3050	3150	14.5	15.5
+#D8ECDF	3100	30	"sortings | rating 3100
+10 / 175 problems
+5.7% prevalence"	sortings | 3100	3050	3150	29.5	30.5
+#EDF5EA	3100	8	"string suffix structures | rating 3100
+2 / 175 problems
+1.1% prevalence"	string suffix structures | 3100	3050	3150	7.5	8.5
+#E8F2E7	3100	24	"strings | rating 3100
+4 / 175 problems
+2.3% prevalence"	strings | 3100	3050	3150	23.5	24.5
+#F2F7ED	3100	7	"ternary search | rating 3100
+0 / 175 problems
+0.0% prevalence"	ternary search | 3100	3050	3150	6.5	7.5
+#98CFBD	3100	27	"trees | rating 3100
+28 / 175 problems
+16.0% prevalence"	trees | 3100	3050	3150	26.5	27.5
+#E5F1E6	3100	22	"two pointers | rating 3100
+5 / 175 problems
+2.9% prevalence"	two pointers | 3100	3050	3150	21.5	22.5
+#E3F1E5	3200	19	"*special | rating 3200
+5 / 158 problems
+3.2% prevalence"	*special | 3200	3150	3250	18.5	19.5
+#ECF4EA	3200	5	"2-sat | rating 3200
+2 / 158 problems
+1.3% prevalence"	2-sat | 3200	3150	3250	4.5	5.5
+#BEE1D1	3200	31	"binary search | rating 3200
+17 / 158 problems
+10.8% prevalence"	binary search | 3200	3150	3250	30.5	31.5
+#D5EADD	3200	23	"bitmasks | rating 3200
+10 / 158 problems
+6.3% prevalence"	bitmasks | 3200	3150	3250	22.5	23.5
+#D2E9DC	3200	32	"brute force | rating 3200
+11 / 158 problems
+7.0% prevalence"	brute force | 3200	3150	3250	31.5	32.5
+#EFF6EB	3200	3	"chinese remainder theorem | rating 3200
+1 / 158 problems
+0.6% prevalence"	chinese remainder theorem | 3200	3150	3250	2.5	3.5
+#CCE7D8	3200	25	"combinatorics | rating 3200
+13 / 158 problems
+8.2% prevalence"	combinatorics | 3200	3150	3250	24.5	25.5
+#F2F7ED	3200	1	"communication | rating 3200
+0 / 158 problems
+0.0% prevalence"	communication | 3200	3150	3250	0.5	1.5
+#90CCB9	3200	34	"constructive algorithms | rating 3200
+27 / 158 problems
+17.1% prevalence"	constructive algorithms | 3200	3150	3250	33.5	34.5
+#44A398	3200	33	"data structures | rating 3200
+43 / 158 problems
+27.2% prevalence"	data structures | 3200	3150	3250	32.5	33.5
+#D5EADD	3200	28	"dfs and similar | rating 3200
+10 / 158 problems
+6.3% prevalence"	dfs and similar | 3200	3150	3250	27.5	28.5
+#DBEDE0	3200	18	"divide and conquer | rating 3200
+8 / 158 problems
+5.1% prevalence"	divide and conquer | 3200	3150	3250	17.5	18.5
+#4EA89B	3200	35	"dp | rating 3200
+41 / 158 problems
+25.9% prevalence"	dp | 3200	3150	3250	34.5	35.5
+#ECF4EA	3200	21	"dsu | rating 3200
+2 / 158 problems
+1.3% prevalence"	dsu | 3200	3150	3250	20.5	21.5
+#F2F7ED	3200	4	"expression parsing | rating 3200
+0 / 158 problems
+0.0% prevalence"	expression parsing | 3200	3150	3250	3.5	4.5
+#E3F1E5	3200	10	"fft | rating 3200
+5 / 158 problems
+3.2% prevalence"	fft | 3200	3150	3250	9.5	10.5
+#DEEEE2	3200	12	"flows | rating 3200
+7 / 158 problems
+4.4% prevalence"	flows | 3200	3150	3250	11.5	12.5
+#E1EFE3	3200	17	"games | rating 3200
+6 / 158 problems
+3.8% prevalence"	games | 3200	3150	3250	16.5	17.5
+#DEEEE2	3200	20	"geometry | rating 3200
+7 / 158 problems
+4.4% prevalence"	geometry | 3200	3150	3250	19.5	20.5
+#ECF4EA	3200	9	"graph matchings | rating 3200
+2 / 158 problems
+1.3% prevalence"	graph matchings | 3200	3150	3250	8.5	9.5
+#9ED2C0	3200	29	"graphs | rating 3200
+24 / 158 problems
+15.2% prevalence"	graphs | 3200	3150	3250	28.5	29.5
+#C3E3D4	3200	38	"greedy | rating 3200
+16 / 158 problems
+10.1% prevalence"	greedy | 3200	3150	3250	37.5	38.5
+#E6F2E7	3200	13	"hashing | rating 3200
+4 / 158 problems
+2.5% prevalence"	hashing | 3200	3150	3250	12.5	13.5
+#D2E9DC	3200	36	"implementation | rating 3200
+11 / 158 problems
+7.0% prevalence"	implementation | 3200	3150	3250	35.5	36.5
+#C9E5D7	3200	16	"interactive | rating 3200
+14 / 158 problems
+8.9% prevalence"	interactive | 3200	3150	3250	15.5	16.5
+#6FBBA9	3200	37	"math | rating 3200
+34 / 158 problems
+21.5% prevalence"	math | 3200	3150	3250	36.5	37.5
+#DEEEE2	3200	11	"matrices | rating 3200
+7 / 158 problems
+4.4% prevalence"	matrices | 3200	3150	3250	10.5	11.5
+#EFF6EB	3200	6	"meet-in-the-middle | rating 3200
+1 / 158 problems
+0.6% prevalence"	meet-in-the-middle | 3200	3150	3250	5.5	6.5
+#D8ECDF	3200	26	"number theory | rating 3200
+9 / 158 problems
+5.7% prevalence"	number theory | 3200	3150	3250	25.5	26.5
+#E1EFE3	3200	14	"probabilities | rating 3200
+6 / 158 problems
+3.8% prevalence"	probabilities | 3200	3150	3250	13.5	14.5
+#F2F7ED	3200	2	"schedules | rating 3200
+0 / 158 problems
+0.0% prevalence"	schedules | 3200	3150	3250	1.5	2.5
+#E6F2E7	3200	15	"shortest paths | rating 3200
+4 / 158 problems
+2.5% prevalence"	shortest paths | 3200	3150	3250	14.5	15.5
+#ECF4EA	3200	30	"sortings | rating 3200
+2 / 158 problems
+1.3% prevalence"	sortings | 3200	3150	3250	29.5	30.5
+#E9F3E8	3200	8	"string suffix structures | rating 3200
+3 / 158 problems
+1.9% prevalence"	string suffix structures | 3200	3150	3250	7.5	8.5
+#D8ECDF	3200	24	"strings | rating 3200
+9 / 158 problems
+5.7% prevalence"	strings | 3200	3150	3250	23.5	24.5
+#F2F7ED	3200	7	"ternary search | rating 3200
+0 / 158 problems
+0.0% prevalence"	ternary search | 3200	3150	3250	6.5	7.5
+#8BCAB7	3200	27	"trees | rating 3200
+28 / 158 problems
+17.7% prevalence"	trees | 3200	3150	3250	26.5	27.5
+#E6F2E7	3200	22	"two pointers | rating 3200
+4 / 158 problems
+2.5% prevalence"	two pointers | 3200	3150	3250	21.5	22.5
+#EFF6EB	3300	19	"*special | rating 3300
+1 / 140 problems
+0.7% prevalence"	*special | 3300	3250	3350	18.5	19.5
+#F2F7ED	3300	5	"2-sat | rating 3300
+0 / 140 problems
+0.0% prevalence"	2-sat | 3300	3250	3350	4.5	5.5
+#B4DCCC	3300	31	"binary search | rating 3300
+17 / 140 problems
+12.1% prevalence"	binary search | 3300	3250	3350	30.5	31.5
+#CEE7D9	3300	23	"bitmasks | rating 3300
+11 / 140 problems
+7.9% prevalence"	bitmasks | 3300	3250	3350	22.5	23.5
+#CEE7D9	3300	32	"brute force | rating 3300
+11 / 140 problems
+7.9% prevalence"	brute force | 3300	3250	3350	31.5	32.5
+#F2F7ED	3300	3	"chinese remainder theorem | rating 3300
+0 / 140 problems
+0.0% prevalence"	chinese remainder theorem | 3300	3250	3350	2.5	3.5
+#9FD3C1	3300	25	"combinatorics | rating 3300
+21 / 140 problems
+15.0% prevalence"	combinatorics | 3300	3250	3350	24.5	25.5
+#F2F7ED	3300	1	"communication | rating 3300
+0 / 140 problems
+0.0% prevalence"	communication | 3300	3250	3350	0.5	1.5
+#8FCBB9	3300	34	"constructive algorithms | rating 3300
+24 / 140 problems
+17.1% prevalence"	constructive algorithms | 3300	3250	3350	33.5	34.5
+#28948E	3300	33	"data structures | rating 3300
+43 / 140 problems
+30.7% prevalence"	data structures | 3300	3250	3350	32.5	33.5
+#D1E9DB	3300	28	"dfs and similar | rating 3300
+10 / 140 problems
+7.1% prevalence"	dfs and similar | 3300	3250	3350	27.5	28.5
+#DEEEE2	3300	18	"divide and conquer | rating 3300
+6 / 140 problems
+4.3% prevalence"	divide and conquer | 3300	3250	3350	17.5	18.5
+#50A99C	3300	35	"dp | rating 3300
+36 / 140 problems
+25.7% prevalence"	dp | 3300	3250	3350	34.5	35.5
+#DEEEE2	3300	21	"dsu | rating 3300
+6 / 140 problems
+4.3% prevalence"	dsu | 3300	3250	3350	20.5	21.5
+#F2F7ED	3300	4	"expression parsing | rating 3300
+0 / 140 problems
+0.0% prevalence"	expression parsing | 3300	3250	3350	3.5	4.5
+#D8ECDF	3300	10	"fft | rating 3300
+8 / 140 problems
+5.7% prevalence"	fft | 3300	3250	3350	9.5	10.5
+#DEEEE2	3300	12	"flows | rating 3300
+6 / 140 problems
+4.3% prevalence"	flows | 3300	3250	3350	11.5	12.5
+#E8F3E8	3300	17	"games | rating 3300
+3 / 140 problems
+2.1% prevalence"	games | 3300	3250	3350	16.5	17.5
+#BFE1D1	3300	20	"geometry | rating 3300
+15 / 140 problems
+10.7% prevalence"	geometry | 3300	3250	3350	19.5	20.5
+#E5F1E6	3300	9	"graph matchings | rating 3300
+4 / 140 problems
+2.9% prevalence"	graph matchings | 3300	3250	3350	8.5	9.5
+#A5D5C4	3300	29	"graphs | rating 3300
+20 / 140 problems
+14.3% prevalence"	graphs | 3300	3250	3350	28.5	29.5
+#95CEBB	3300	38	"greedy | rating 3300
+23 / 140 problems
+16.4% prevalence"	greedy | 3300	3250	3350	37.5	38.5
+#EBF4E9	3300	13	"hashing | rating 3300
+2 / 140 problems
+1.4% prevalence"	hashing | 3300	3250	3350	12.5	13.5
+#E2F0E4	3300	36	"implementation | rating 3300
+5 / 140 problems
+3.6% prevalence"	implementation | 3300	3250	3350	35.5	36.5
+#DEEEE2	3300	16	"interactive | rating 3300
+6 / 140 problems
+4.3% prevalence"	interactive | 3300	3250	3350	15.5	16.5
+#50A99C	3300	37	"math | rating 3300
+36 / 140 problems
+25.7% prevalence"	math | 3300	3250	3350	36.5	37.5
+#EBF4E9	3300	11	"matrices | rating 3300
+2 / 140 problems
+1.4% prevalence"	matrices | 3300	3250	3350	10.5	11.5
+#EFF6EB	3300	6	"meet-in-the-middle | rating 3300
+1 / 140 problems
+0.7% prevalence"	meet-in-the-middle | 3300	3250	3350	5.5	6.5
+#D1E9DB	3300	26	"number theory | rating 3300
+10 / 140 problems
+7.1% prevalence"	number theory | 3300	3250	3350	25.5	26.5
+#E2F0E4	3300	14	"probabilities | rating 3300
+5 / 140 problems
+3.6% prevalence"	probabilities | 3300	3250	3350	13.5	14.5
+#EFF6EB	3300	2	"schedules | rating 3300
+1 / 140 problems
+0.7% prevalence"	schedules | 3300	3250	3350	1.5	2.5
+#E8F3E8	3300	15	"shortest paths | rating 3300
+3 / 140 problems
+2.1% prevalence"	shortest paths | 3300	3250	3350	14.5	15.5
+#D8ECDF	3300	30	"sortings | rating 3300
+8 / 140 problems
+5.7% prevalence"	sortings | 3300	3250	3350	29.5	30.5
+#E5F1E6	3300	8	"string suffix structures | rating 3300
+4 / 140 problems
+2.9% prevalence"	string suffix structures | 3300	3250	3350	7.5	8.5
+#E5F1E6	3300	24	"strings | rating 3300
+4 / 140 problems
+2.9% prevalence"	strings | 3300	3250	3350	23.5	24.5
+#F2F7ED	3300	7	"ternary search | rating 3300
+0 / 140 problems
+0.0% prevalence"	ternary search | 3300	3250	3350	6.5	7.5
+#AAD7C6	3300	27	"trees | rating 3300
+19 / 140 problems
+13.6% prevalence"	trees | 3300	3250	3350	26.5	27.5
+#DBEDE0	3300	22	"two pointers | rating 3300
+7 / 140 problems
+5.0% prevalence"	two pointers | 3300	3250	3350	21.5	22.5
+#E8F3E7	3400	19	"*special | rating 3400
+2 / 91 problems
+2.2% prevalence"	*special | 3400	3350	3450	18.5	19.5
+#EDF5EA	3400	5	"2-sat | rating 3400
+1 / 91 problems
+1.1% prevalence"	2-sat | 3400	3350	3450	4.5	5.5
+#B5DCCC	3400	31	"binary search | rating 3400
+11 / 91 problems
+12.1% prevalence"	binary search | 3400	3350	3450	30.5	31.5
+#E3F0E5	3400	23	"bitmasks | rating 3400
+3 / 91 problems
+3.3% prevalence"	bitmasks | 3400	3350	3450	22.5	23.5
+#D4EADC	3400	32	"brute force | rating 3400
+6 / 91 problems
+6.6% prevalence"	brute force | 3400	3350	3450	31.5	32.5
+#F2F7ED	3400	3	"chinese remainder theorem | rating 3400
+0 / 91 problems
+0.0% prevalence"	chinese remainder theorem | 3400	3350	3450	2.5	3.5
+#C5E3D4	3400	25	"combinatorics | rating 3400
+9 / 91 problems
+9.9% prevalence"	combinatorics | 3400	3350	3450	24.5	25.5
+#F2F7ED	3400	1	"communication | rating 3400
+0 / 91 problems
+0.0% prevalence"	communication | 3400	3350	3450	0.5	1.5
+#ADD9C8	3400	34	"constructive algorithms | rating 3400
+12 / 91 problems
+13.2% prevalence"	constructive algorithms | 3400	3350	3450	33.5	34.5
+#238487	3400	33	"data structures | rating 3400
+31 / 91 problems
+34.1% prevalence"	data structures | 3400	3350	3450	32.5	33.5
+#C5E3D4	3400	28	"dfs and similar | rating 3400
+9 / 91 problems
+9.9% prevalence"	dfs and similar | 3400	3350	3450	27.5	28.5
+#94CEBB	3400	18	"divide and conquer | rating 3400
+15 / 91 problems
+16.5% prevalence"	divide and conquer | 3400	3350	3450	17.5	18.5
+#6BB9A8	3400	35	"dp | rating 3400
+20 / 91 problems
+22.0% prevalence"	dp | 3400	3350	3450	34.5	35.5
+#DEEEE2	3400	21	"dsu | rating 3400
+4 / 91 problems
+4.4% prevalence"	dsu | 3400	3350	3450	20.5	21.5
+#EDF5EA	3400	4	"expression parsing | rating 3400
+1 / 91 problems
+1.1% prevalence"	expression parsing | 3400	3350	3450	3.5	4.5
+#C5E3D4	3400	10	"fft | rating 3400
+9 / 91 problems
+9.9% prevalence"	fft | 3400	3350	3450	9.5	10.5
+#DEEEE2	3400	12	"flows | rating 3400
+4 / 91 problems
+4.4% prevalence"	flows | 3400	3350	3450	11.5	12.5
+#DEEEE2	3400	17	"games | rating 3400
+4 / 91 problems
+4.4% prevalence"	games | 3400	3350	3450	16.5	17.5
+#DEEEE2	3400	20	"geometry | rating 3400
+4 / 91 problems
+4.4% prevalence"	geometry | 3400	3350	3450	19.5	20.5
+#E3F0E5	3400	9	"graph matchings | rating 3400
+3 / 91 problems
+3.3% prevalence"	graph matchings | 3400	3350	3450	8.5	9.5
+#9DD1BF	3400	29	"graphs | rating 3400
+14 / 91 problems
+15.4% prevalence"	graphs | 3400	3350	3450	28.5	29.5
+#ADD9C8	3400	38	"greedy | rating 3400
+12 / 91 problems
+13.2% prevalence"	greedy | 3400	3350	3450	37.5	38.5
+#E3F0E5	3400	13	"hashing | rating 3400
+3 / 91 problems
+3.3% prevalence"	hashing | 3400	3350	3450	12.5	13.5
+#E3F0E5	3400	36	"implementation | rating 3400
+3 / 91 problems
+3.3% prevalence"	implementation | 3400	3350	3450	35.5	36.5
+#D9ECDF	3400	16	"interactive | rating 3400
+5 / 91 problems
+5.5% prevalence"	interactive | 3400	3350	3450	15.5	16.5
+#268E8B	3400	37	"math | rating 3400
+29 / 91 problems
+31.9% prevalence"	math | 3400	3350	3450	36.5	37.5
+#EDF5EA	3400	11	"matrices | rating 3400
+1 / 91 problems
+1.1% prevalence"	matrices | 3400	3350	3450	10.5	11.5
+#E3F0E5	3400	6	"meet-in-the-middle | rating 3400
+3 / 91 problems
+3.3% prevalence"	meet-in-the-middle | 3400	3350	3450	5.5	6.5
+#BDE0D0	3400	26	"number theory | rating 3400
+10 / 91 problems
+11.0% prevalence"	number theory | 3400	3350	3450	25.5	26.5
+#E3F0E5	3400	14	"probabilities | rating 3400
+3 / 91 problems
+3.3% prevalence"	probabilities | 3400	3350	3450	13.5	14.5
+#F2F7ED	3400	2	"schedules | rating 3400
+0 / 91 problems
+0.0% prevalence"	schedules | 3400	3350	3450	1.5	2.5
+#E3F0E5	3400	15	"shortest paths | rating 3400
+3 / 91 problems
+3.3% prevalence"	shortest paths | 3400	3350	3450	14.5	15.5
+#E3F0E5	3400	30	"sortings | rating 3400
+3 / 91 problems
+3.3% prevalence"	sortings | 3400	3350	3450	29.5	30.5
+#D9ECDF	3400	8	"string suffix structures | rating 3400
+5 / 91 problems
+5.5% prevalence"	string suffix structures | 3400	3350	3450	7.5	8.5
+#D4EADC	3400	24	"strings | rating 3400
+6 / 91 problems
+6.6% prevalence"	strings | 3400	3350	3450	23.5	24.5
+#F2F7ED	3400	7	"ternary search | rating 3400
+0 / 91 problems
+0.0% prevalence"	ternary search | 3400	3350	3450	6.5	7.5
+#83C6B3	3400	27	"trees | rating 3400
+17 / 91 problems
+18.7% prevalence"	trees | 3400	3350	3450	26.5	27.5
+#E8F3E7	3400	22	"two pointers | rating 3400
+2 / 91 problems
+2.2% prevalence"	two pointers | 3400	3350	3450	21.5	22.5
+#F0F6EC	3500	19	"*special | rating 3500
+1 / 250 problems
+0.4% prevalence"	*special | 3500	3450	3550	18.5	19.5
+#F0F6EC	3500	5	"2-sat | rating 3500
+1 / 250 problems
+0.4% prevalence"	2-sat | 3500	3450	3550	4.5	5.5
+#CBE6D8	3500	31	"binary search | rating 3500
+21 / 250 problems
+8.4% prevalence"	binary search | 3500	3450	3550	30.5	31.5
+#D5EADD	3500	23	"bitmasks | rating 3500
+16 / 250 problems
+6.4% prevalence"	bitmasks | 3500	3450	3550	22.5	23.5
+#CFE8DA	3500	32	"brute force | rating 3500
+19 / 250 problems
+7.6% prevalence"	brute force | 3500	3450	3550	31.5	32.5
+#EEF5EB	3500	3	"chinese remainder theorem | rating 3500
+2 / 250 problems
+0.8% prevalence"	chinese remainder theorem | 3500	3450	3550	2.5	3.5
+#CBE6D8	3500	25	"combinatorics | rating 3500
+21 / 250 problems
+8.4% prevalence"	combinatorics | 3500	3450	3550	24.5	25.5
+#F0F6EC	3500	1	"communication | rating 3500
+1 / 250 problems
+0.4% prevalence"	communication | 3500	3450	3550	0.5	1.5
+#6BB9A8	3500	34	"constructive algorithms | rating 3500
+55 / 250 problems
+22.0% prevalence"	constructive algorithms | 3500	3450	3550	33.5	34.5
+#51AA9D	3500	33	"data structures | rating 3500
+64 / 250 problems
+25.6% prevalence"	data structures | 3500	3450	3550	32.5	33.5
+#DCEDE1	3500	28	"dfs and similar | rating 3500
+12 / 250 problems
+4.8% prevalence"	dfs and similar | 3500	3450	3550	27.5	28.5
+#D1E9DB	3500	18	"divide and conquer | rating 3500
+18 / 250 problems
+7.2% prevalence"	divide and conquer | 3500	3450	3550	17.5	18.5
+#29978F	3500	35	"dp | rating 3500
+75 / 250 problems
+30.0% prevalence"	dp | 3500	3450	3550	34.5	35.5
+#EBF4E9	3500	21	"dsu | rating 3500
+4 / 250 problems
+1.6% prevalence"	dsu | 3500	3450	3550	20.5	21.5
+#F2F7ED	3500	4	"expression parsing | rating 3500
+0 / 250 problems
+0.0% prevalence"	expression parsing | 3500	3450	3550	3.5	4.5
+#DAEDE0	3500	10	"fft | rating 3500
+13 / 250 problems
+5.2% prevalence"	fft | 3500	3450	3550	9.5	10.5
+#E1F0E4	3500	12	"flows | rating 3500
+9 / 250 problems
+3.6% prevalence"	flows | 3500	3450	3550	11.5	12.5
+#DAEDE0	3500	17	"games | rating 3500
+13 / 250 problems
+5.2% prevalence"	games | 3500	3450	3550	16.5	17.5
+#D6EBDE	3500	20	"geometry | rating 3500
+15 / 250 problems
+6.0% prevalence"	geometry | 3500	3450	3550	19.5	20.5
+#EBF4E9	3500	9	"graph matchings | rating 3500
+4 / 250 problems
+1.6% prevalence"	graph matchings | 3500	3450	3550	8.5	9.5
+#ADD8C8	3500	29	"graphs | rating 3500
+33 / 250 problems
+13.2% prevalence"	graphs | 3500	3450	3550	28.5	29.5
+#9ED2C0	3500	38	"greedy | rating 3500
+38 / 250 problems
+15.2% prevalence"	greedy | 3500	3450	3550	37.5	38.5
+#E7F2E7	3500	13	"hashing | rating 3500
+6 / 250 problems
+2.4% prevalence"	hashing | 3500	3450	3550	12.5	13.5
+#C8E5D6	3500	36	"implementation | rating 3500
+23 / 250 problems
+9.2% prevalence"	implementation | 3500	3450	3550	35.5	36.5
+#CBE6D8	3500	16	"interactive | rating 3500
+21 / 250 problems
+8.4% prevalence"	interactive | 3500	3450	3550	15.5	16.5
+#7FC5B1	3500	37	"math | rating 3500
+48 / 250 problems
+19.2% prevalence"	math | 3500	3450	3550	36.5	37.5
+#EBF4E9	3500	11	"matrices | rating 3500
+4 / 250 problems
+1.6% prevalence"	matrices | 3500	3450	3550	10.5	11.5
+#EEF5EB	3500	6	"meet-in-the-middle | rating 3500
+2 / 250 problems
+0.8% prevalence"	meet-in-the-middle | 3500	3450	3550	5.5	6.5
+#DAEDE0	3500	26	"number theory | rating 3500
+13 / 250 problems
+5.2% prevalence"	number theory | 3500	3450	3550	25.5	26.5
+#E7F2E7	3500	14	"probabilities | rating 3500
+6 / 250 problems
+2.4% prevalence"	probabilities | 3500	3450	3550	13.5	14.5
+#F0F6EC	3500	2	"schedules | rating 3500
+1 / 250 problems
+0.4% prevalence"	schedules | 3500	3450	3550	1.5	2.5
+#EBF4E9	3500	15	"shortest paths | rating 3500
+4 / 250 problems
+1.6% prevalence"	shortest paths | 3500	3450	3550	14.5	15.5
+#E0EFE3	3500	30	"sortings | rating 3500
+10 / 250 problems
+4.0% prevalence"	sortings | 3500	3450	3550	29.5	30.5
+#E9F3E8	3500	8	"string suffix structures | rating 3500
+5 / 250 problems
+2.0% prevalence"	string suffix structures | 3500	3450	3550	7.5	8.5
+#E0EFE3	3500	24	"strings | rating 3500
+10 / 250 problems
+4.0% prevalence"	strings | 3500	3450	3550	23.5	24.5
+#EDF5EA	3500	7	"ternary search | rating 3500
+3 / 250 problems
+1.2% prevalence"	ternary search | 3500	3450	3550	6.5	7.5
+#95CEBC	3500	27	"trees | rating 3500
+41 / 250 problems
+16.4% prevalence"	trees | 3500	3450	3550	26.5	27.5
+#E5F1E6	3500	22	"two pointers | rating 3500
+7 / 250 problems
+2.8% prevalence"	two pointers | 3500	3450	3550	21.5	22.5

@@ -1,0 +1,128 @@
+x	y	label	showSelected1
+6	2.9418554113491	No solver counts to display	2-sat | 900
+6	2.9418554113491	No solver counts to display	2-sat | 1000
+6	2.9418554113491	No solver counts to display	2-sat | 1100
+6	2.9418554113491	No solver counts to display	2-sat | 1200
+6	2.9418554113491	No solver counts to display	2-sat | 1300
+6	2.9418554113491	No solver counts to display	2-sat | 1800
+6	2.9418554113491	No solver counts to display	2-sat | 2900
+6	2.9418554113491	No solver counts to display	2-sat | 3000
+6	2.9418554113491	No solver counts to display	2-sat | 3300
+6	2.9418554113491	No solver counts to display	chinese remainder theorem | 900
+6	2.9418554113491	No solver counts to display	chinese remainder theorem | 1100
+6	2.9418554113491	No solver counts to display	chinese remainder theorem | 1200
+6	2.9418554113491	No solver counts to display	chinese remainder theorem | 1400
+6	2.9418554113491	No solver counts to display	chinese remainder theorem | 1500
+6	2.9418554113491	No solver counts to display	chinese remainder theorem | 1600
+6	2.9418554113491	No solver counts to display	chinese remainder theorem | 2500
+6	2.9418554113491	No solver counts to display	chinese remainder theorem | 3000
+6	2.9418554113491	No solver counts to display	chinese remainder theorem | 3300
+6	2.9418554113491	No solver counts to display	chinese remainder theorem | 3400
+6	2.9418554113491	No solver counts to display	communication | 800
+6	2.9418554113491	No solver counts to display	communication | 900
+6	2.9418554113491	No solver counts to display	communication | 1000
+6	2.9418554113491	No solver counts to display	communication | 1100
+6	2.9418554113491	No solver counts to display	communication | 1200
+6	2.9418554113491	No solver counts to display	communication | 1300
+6	2.9418554113491	No solver counts to display	communication | 1400
+6	2.9418554113491	No solver counts to display	communication | 1500
+6	2.9418554113491	No solver counts to display	communication | 1600
+6	2.9418554113491	No solver counts to display	communication | 1700
+6	2.9418554113491	No solver counts to display	communication | 1800
+6	2.9418554113491	No solver counts to display	communication | 1900
+6	2.9418554113491	No solver counts to display	communication | 2300
+6	2.9418554113491	No solver counts to display	communication | 2400
+6	2.9418554113491	No solver counts to display	communication | 2500
+6	2.9418554113491	No solver counts to display	communication | 2600
+6	2.9418554113491	No solver counts to display	communication | 2800
+6	2.9418554113491	No solver counts to display	communication | 3000
+6	2.9418554113491	No solver counts to display	communication | 3100
+6	2.9418554113491	No solver counts to display	communication | 3200
+6	2.9418554113491	No solver counts to display	communication | 3300
+6	2.9418554113491	No solver counts to display	communication | 3400
+6	2.9418554113491	No solver counts to display	divide and conquer | 800
+6	2.9418554113491	No solver counts to display	divide and conquer | 900
+6	2.9418554113491	No solver counts to display	divide and conquer | 1000
+6	2.9418554113491	No solver counts to display	divide and conquer | 1100
+6	2.9418554113491	No solver counts to display	dsu | 900
+6	2.9418554113491	No solver counts to display	expression parsing | 900
+6	2.9418554113491	No solver counts to display	expression parsing | 1000
+6	2.9418554113491	No solver counts to display	expression parsing | 1200
+6	2.9418554113491	No solver counts to display	expression parsing | 2400
+6	2.9418554113491	No solver counts to display	expression parsing | 2700
+6	2.9418554113491	No solver counts to display	expression parsing | 2800
+6	2.9418554113491	No solver counts to display	expression parsing | 2900
+6	2.9418554113491	No solver counts to display	expression parsing | 3100
+6	2.9418554113491	No solver counts to display	expression parsing | 3200
+6	2.9418554113491	No solver counts to display	expression parsing | 3300
+6	2.9418554113491	No solver counts to display	expression parsing | 3500
+6	2.9418554113491	No solver counts to display	fft | 800
+6	2.9418554113491	No solver counts to display	fft | 900
+6	2.9418554113491	No solver counts to display	fft | 1100
+6	2.9418554113491	No solver counts to display	fft | 1200
+6	2.9418554113491	No solver counts to display	fft | 1300
+6	2.9418554113491	No solver counts to display	fft | 1400
+6	2.9418554113491	No solver counts to display	fft | 1500
+6	2.9418554113491	No solver counts to display	fft | 1600
+6	2.9418554113491	No solver counts to display	fft | 1800
+6	2.9418554113491	No solver counts to display	fft | 2100
+6	2.9418554113491	No solver counts to display	flows | 900
+6	2.9418554113491	No solver counts to display	flows | 1000
+6	2.9418554113491	No solver counts to display	flows | 1200
+6	2.9418554113491	No solver counts to display	flows | 1500
+6	2.9418554113491	No solver counts to display	graph matchings | 900
+6	2.9418554113491	No solver counts to display	graph matchings | 1000
+6	2.9418554113491	No solver counts to display	graph matchings | 1500
+6	2.9418554113491	No solver counts to display	hashing | 900
+6	2.9418554113491	No solver counts to display	hashing | 1000
+6	2.9418554113491	No solver counts to display	interactive | 800
+6	2.9418554113491	No solver counts to display	interactive | 1100
+6	2.9418554113491	No solver counts to display	matrices | 800
+6	2.9418554113491	No solver counts to display	matrices | 1000
+6	2.9418554113491	No solver counts to display	matrices | 1100
+6	2.9418554113491	No solver counts to display	meet-in-the-middle | 800
+6	2.9418554113491	No solver counts to display	meet-in-the-middle | 900
+6	2.9418554113491	No solver counts to display	meet-in-the-middle | 1000
+6	2.9418554113491	No solver counts to display	meet-in-the-middle | 1100
+6	2.9418554113491	No solver counts to display	meet-in-the-middle | 1200
+6	2.9418554113491	No solver counts to display	meet-in-the-middle | 1600
+6	2.9418554113491	No solver counts to display	meet-in-the-middle | 2000
+6	2.9418554113491	No solver counts to display	probabilities | 900
+6	2.9418554113491	No solver counts to display	probabilities | 1000
+6	2.9418554113491	No solver counts to display	probabilities | 1200
+6	2.9418554113491	No solver counts to display	probabilities | 1400
+6	2.9418554113491	No solver counts to display	schedules | 1000
+6	2.9418554113491	No solver counts to display	schedules | 1500
+6	2.9418554113491	No solver counts to display	schedules | 1900
+6	2.9418554113491	No solver counts to display	schedules | 2100
+6	2.9418554113491	No solver counts to display	schedules | 2200
+6	2.9418554113491	No solver counts to display	schedules | 2300
+6	2.9418554113491	No solver counts to display	schedules | 2400
+6	2.9418554113491	No solver counts to display	schedules | 2600
+6	2.9418554113491	No solver counts to display	schedules | 2700
+6	2.9418554113491	No solver counts to display	schedules | 2800
+6	2.9418554113491	No solver counts to display	schedules | 2900
+6	2.9418554113491	No solver counts to display	schedules | 3000
+6	2.9418554113491	No solver counts to display	schedules | 3100
+6	2.9418554113491	No solver counts to display	schedules | 3200
+6	2.9418554113491	No solver counts to display	schedules | 3400
+6	2.9418554113491	No solver counts to display	shortest paths | 900
+6	2.9418554113491	No solver counts to display	shortest paths | 1200
+6	2.9418554113491	No solver counts to display	string suffix structures | 900
+6	2.9418554113491	No solver counts to display	string suffix structures | 1000
+6	2.9418554113491	No solver counts to display	string suffix structures | 1100
+6	2.9418554113491	No solver counts to display	string suffix structures | 1200
+6	2.9418554113491	No solver counts to display	string suffix structures | 1300
+6	2.9418554113491	No solver counts to display	string suffix structures | 1400
+6	2.9418554113491	No solver counts to display	ternary search | 900
+6	2.9418554113491	No solver counts to display	ternary search | 1000
+6	2.9418554113491	No solver counts to display	ternary search | 1200
+6	2.9418554113491	No solver counts to display	ternary search | 2700
+6	2.9418554113491	No solver counts to display	ternary search | 2800
+6	2.9418554113491	No solver counts to display	ternary search | 2900
+6	2.9418554113491	No solver counts to display	ternary search | 3000
+6	2.9418554113491	No solver counts to display	ternary search | 3100
+6	2.9418554113491	No solver counts to display	ternary search | 3200
+6	2.9418554113491	No solver counts to display	ternary search | 3300
+6	2.9418554113491	No solver counts to display	ternary search | 3400
+6	2.9418554113491	No solver counts to display	trees | 1000

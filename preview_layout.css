@@ -1,0 +1,30 @@
+/* keep the native animint table intact. enlarge it on wide desktop screens. */
+#plot {
+  width: fit-content;
+  margin-inline: auto;
+}
+
+/* give native tooltips room to wrap. on the right-hand panels, place them
+   to the left of the pointer so problem details stay inside the viewport. */
+#plot .animint-tooltip {
+  width: max-content;
+  max-width: min(300px, 40vw);
+}
+#plot .animint-tooltip[style*="opacity: 0.7"] {
+  opacity: 1 !important;
+}
+#plot:has([class$="_point_explorer"]:hover) .animint-tooltip,
+#plot:has([class$="_rect_cooccurrence"]:hover) .animint-tooltip {
+  transform: translate(calc(-100% - 20px), -50%);
+}
+
+@media (min-width: 1700px) {
+  #plot {
+    zoom: 1.3;
+  }
+  /* animint positions tooltips using page coordinates. cancel the zoom for
+     this absolute-positioned element so those coordinates remain aligned. */
+  #plot .animint-tooltip {
+    zoom: 0.7692307692;
+  }
+}
